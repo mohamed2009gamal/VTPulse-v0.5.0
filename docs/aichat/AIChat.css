@@ -1,0 +1,366 @@
+/* ============================================================
+   AIChat — Centered Modal Variant
+   Matches: red/blue/black, Bebas+Outfit, brutal design
+   FAB: r:24px b:240px z:10000 (above footer/toggle)
+   Modal: CENTERED, full modal treatment
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600&display=swap');
+
+:root {
+  --red: #E63946;
+  --red-dark: #b92d38;
+  --blue: #2563EB;
+  --blue-dark: #1D3557;
+  --black: #0A0A0A;
+  --white: #F5F5F5;
+  --font-display: 'Bebas Neue', sans-serif;
+  --font-body: 'Outfit', sans-serif;
+  --radius: 20px;
+  --transition: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ─────────────────────────────────────────────────────
+   FAB Button (Floating Action Button)
+   ───────────────────────────────────────────────────── */
+
+.ai-fab {
+  position: fixed;
+  right: 24px;
+  bottom: 240px; /* Above footer + toggle + backtop */
+  z-index: 10000;
+  width: 64px;
+  height: 64px;
+  border-radius: var(--radius);
+  border: none;
+  background: var(--blue);
+  color: var(--white);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition);
+  box-shadow: 0 12px 32px rgba(37, 99, 235, 0.4);
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.ai-fab:hover {
+  transform: translateY(-6px) scale(1.08);
+  background: var(--blue-dark);
+  box-shadow: 0 20px 50px rgba(37, 99, 235, 0.5);
+}
+
+.ai-fab:active {
+  transform: scale(0.96);
+}
+
+.ai-fab svg {
+  width: 28px;
+  height: 28px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+}
+
+/* ─────────────────────────────────────────────────────
+   Backdrop (semi-transparent blur)
+   ───────────────────────────────────────────────────── */
+
+.ai-chat-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 10, 10, 0.65);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--transition);
+  z-index: 9999;
+}
+
+.ai-chat-backdrop.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* ─────────────────────────────────────────────────────
+   Chat Modal — CENTERED
+   ───────────────────────────────────────────────────── */
+
+.ai-chat {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.9);
+  width: 480px;
+  height: 600px;
+  max-height: 85vh;
+  max-width: 95vw;
+  border-radius: var(--radius);
+  box-shadow: 0 40px 100px rgba(0, 0, 0, 0.7);
+  display: flex;
+  flex-direction: column;
+  background: var(--black);
+  color: var(--white);
+  opacity: 0;
+  pointer-events: none;
+  transition: all var(--transition);
+  z-index: 10010;
+  font-family: var(--font-body);
+  overflow: hidden;
+}
+
+.ai-chat.open {
+  transform: translate(-50%, -50%) scale(1);
+  opacity: 1;
+  pointer-events: auto;
+  box-shadow: 0 50px 120px rgba(0, 0, 0, 0.8);
+}
+
+/* ─────────────────────────────────────────────────────
+   Header: Brutal gradient (blue → red)
+   ───────────────────────────────────────────────────── */
+
+.ai-chat-header {
+  padding: 20px 24px;
+  background: linear-gradient(135deg, var(--blue) 0%, var(--red) 100%);
+  border-radius: var(--radius) var(--radius) 0 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--white);
+  flex-shrink: 0;
+}
+
+.ai-chat-header button {
+  background: none;
+  border Ascend;
+  border: none;
+  color: var(--white);
+  font-size: 28px;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: all 0.2s;
+  opacity: 0.85;
+  line-height: 1;
+}
+
+.ai-chat-header button:hover {
+  background: rgba(255, 255, 255, 0.15);
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+/* ─────────────────────────────────────────────────────
+   Messages Container
+   ───────────────────────────────────────────────────── */
+
+.ai-chat-body {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  scroll-behavior: smooth;
+}
+
+.msg {
+  max-width: 85%;
+  padding: 14px 18px;
+  border-radius: 14px;
+  font-size: 14px;
+  line-height: 1.5;
+  word-wrap: break-word;
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* User message: blue, right-aligned */
+.msg.user {
+  align-self: flex-end;
+  background: var(--blue);
+  color: var(--white);
+  border-bottom-right-radius: 3px;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+}
+
+/* Bot message: subtle blue bg, left-aligned */
+.msg.bot {
+  align-self: flex-start;
+  background: rgba(37, 99, 235, 0.12);
+  color: var(--white);
+  border-bottom-left-radius: 3px;
+  border-left: 3px solid var(--blue);
+}
+
+.msg.bot.loading {
+  font-style: italic;
+  opacity: 0.8;
+}
+
+/* ─────────────────────────────────────────────────────
+   Input Area
+   ───────────────────────────────────────────────────── */
+
+.ai-chat-input {
+  display: flex;
+  gap: 12px;
+  padding: 16px 20px;
+  background: rgba(0, 0, 0, 0.3);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  flex-shrink: 0;
+}
+
+.ai-chat-input input {
+  flex: 1;
+  padding: 12px 16px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  font-family: var(--font-body);
+  font-size: 14px;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--white);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  transition: all 0.2s;
+}
+
+.ai-chat-input input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.ai-chat-input input:focus {
+  background: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.3);
+}
+
+.ai-chat-input input:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Send button: red, brutal */
+.ai-chat-input button {
+  padding: 12px 24px;
+  background: var(--red);
+  color: var(--white);
+  border: none;
+  border-radius: 10px;
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+  flex-shrink: 0;
+  box-shadow: 0 6px 16px rgba(230, 57, 70, 0.3);
+}
+
+.ai-chat-input button:hover:not(:disabled) {
+  background: var(--red-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(230, 57, 70, 0.5);
+}
+
+.ai-chat-input button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.ai-chat-input button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ─────────────────────────────────────────────────────
+   Scrollbar (webkit)
+   ───────────────────────────────────────────────────── */
+
+.ai-chat-body::-webkit-scrollbar {
+  width: 6px;
+}
+
+.ai-chat-body::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.ai-chat-body::-webkit-scrollbar-thumb {
+  background: var(--blue);
+  border-radius: 3px;
+  transition: background 0.2s;
+}
+
+.ai-chat-body::-webkit-scrollbar-thumb:hover {
+  background: var(--red);
+}
+
+/* ─────────────────────────────────────────────────────
+   Responsive
+   ───────────────────────────────────────────────────── */
+
+@media (max-width: 640px) {
+  .ai-fab {
+    width: 56px;
+    height: 56px;
+    bottom: 220px;
+    font-size: 16px;
+  }
+
+  .ai-chat {
+    width: 100vw;
+    height: 100vh;
+    max-width: 100vw;
+    max-height: 100vh;
+    border-radius: 0;
+    top: 0;
+    left: 0;
+    transform: translate(0, 0) scale(1);
+  }
+
+  .ai-chat.open {
+    transform: translate(0, 0) scale(1);
+  }
+
+  .ai-chat-header {
+    border-radius: 0;
+  }
+
+  .msg {
+    max-width: 90%;
+  }
+}
+
+/* ─────────────────────────────────────────────────────
+   Reduced Motion
+   ───────────────────────────────────────────────────── */
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+

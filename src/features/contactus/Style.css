@@ -1,0 +1,463 @@
+/* ============================================
+   VT Contact Form — Blue/Black/Red (Dark)
+                     Blue/Green/White (Light)
+   Blue opacity: 20% - 35%
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+
+/* ─── PAGE SHELL ─── */
+.vt-page-shell {
+  min-height: 100vh;
+  background-color: var(--vt-skills-bg);
+  color: var(--vt-skills-text);
+  font-family: 'JetBrains Mono', 'Courier New', monospace;
+}
+
+/* ─── CONTACT SECTION ─── */
+.vt-cf-shell {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  padding: 80px 20px;
+  overflow: hidden;
+}
+
+/* ─── BACKGROUND GRID ─── */
+.vt-cf-grid {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.3;
+  background-image: 
+    linear-gradient(var(--vt-skills-border) 1px, transparent 1px),
+    linear-gradient(90deg, var(--vt-skills-border) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* ─── WRAPPER ─── */
+.vt-cf-wrapper {
+  position: relative;
+  z-index: 1;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 0;
+  border-radius: 4px;
+  border: 2px solid var(--vt-skills-border);
+  overflow: hidden;
+  background-color: var(--vt-skills-card-bg);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 8px 32px var(--vt-blue-20);
+}
+
+/* ─── LEFT INFO PANEL ─── */
+.vt-cf-info {
+  position: relative;
+  padding: 48px 32px;
+  background: var(--vt-skills-surface);
+  border-right: 2px solid var(--vt-skills-border);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  overflow: hidden;
+}
+
+.vt-cf-info__tag {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  color: var(--vt-skills-accent);
+}
+
+.vt-cf-info__heading {
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 42px;
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin: 0;
+  color: var(--vt-skills-text);
+}
+
+.vt-cf-info__heading--accent {
+  color: var(--vt-skills-accent-hover);
+  font-style: italic;
+}
+
+.vt-cf-info__divider {
+  height: 2px;
+  width: 40px;
+  background: var(--vt-skills-progress);
+  border-radius: 1px;
+}
+
+.vt-cf-info__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.vt-cf-info__list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--vt-skills-text-muted);
+}
+
+.vt-cf-info__icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 14px;
+  color: var(--vt-white);
+}
+
+.vt-cf-info__icon--accent {
+  background: var(--vt-skills-accent);
+}
+
+.vt-cf-info__icon--primary {
+  background: var(--vt-skills-accent-hover);
+}
+
+/* ─── SOCIALS ─── */
+.vt-cf-socials {
+  display: flex;
+  gap: 8px;
+}
+
+.vt-cf-socials__btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 4px;
+  border: 2px solid var(--vt-skills-border);
+  background: transparent;
+  color: var(--vt-skills-text-muted);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  transition: border-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease;
+}
+
+.vt-cf-socials__btn:hover {
+  border-color: var(--vt-skills-border-hover);
+  color: var(--vt-skills-accent);
+  box-shadow: 0 4px 16px var(--vt-blue-20);
+  transform: translateY(-2px);
+}
+
+/* ─── DECORATIVE BRACKET ─── */
+.vt-cf-info__bracket {
+  position: absolute;
+  bottom: 24px;
+  right: 24px;
+  width: 60px;
+  height: 60px;
+  color: var(--vt-skills-border);
+  opacity: 0.5;
+}
+
+/* ─── RIGHT FORM PANEL ─── */
+.vt-cf-form-panel {
+  padding: 48px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.vt-cf-form-panel__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.vt-cf-form-panel__label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  color: var(--vt-skills-accent);
+}
+
+.vt-cf-form-panel__bars {
+  display: flex;
+  gap: 4px;
+  align-items: flex-end;
+  height: 20px;
+}
+
+.vt-cf-form-panel__bars span {
+  width: 3px;
+  background: var(--vt-skills-accent);
+  border-radius: 2px;
+  animation: vt-cf-bar-pulse 1.2s ease-in-out infinite;
+}
+
+.vt-cf-form-panel__bars span:nth-child(1) { height: 8px; animation-delay: 0s; }
+.vt-cf-form-panel__bars span:nth-child(2) { height: 16px; animation-delay: 0.2s; }
+.vt-cf-form-panel__bars span:nth-child(3) { height: 12px; animation-delay: 0.4s; }
+
+@keyframes vt-cf-bar-pulse {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 1; }
+}
+
+/* ─── SUCCESS MESSAGE ─── */
+.vt-cf-success {
+  padding: 12px 16px;
+  border-radius: 4px;
+  border: 2px solid var(--vt-green);
+  background: rgba(22, 163, 74, 0.1);
+  color: var(--vt-green-glow);
+  font-size: 13px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  animation: vt-cf-fade-in 0.3s ease;
+}
+
+@keyframes vt-cf-fade-in {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ─── FORM ROWS ─── */
+.vt-cf-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* ─── FORM FIELDS ─── */
+.vt-cf-field {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.vt-cf-field input,
+.vt-cf-field textarea {
+  width: 100%;
+  padding: 16px 0 8px;
+  border: none;
+  border-bottom: 2px solid var(--vt-skills-border);
+  background: transparent;
+  color: var(--vt-skills-text);
+  font-family: 'JetBrains Mono', 'Courier New', monospace;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.vt-cf-field input:focus,
+.vt-cf-field textarea:focus {
+  border-color: var(--vt-skills-accent);
+}
+
+.vt-cf-field label {
+  position: absolute;
+  left: 0;
+  top: 16px;
+  font-size: 14px;
+  color: var(--vt-skills-text-muted);
+  pointer-events: none;
+  transition: all 0.3s ease;
+}
+
+.vt-cf-field--active label,
+.vt-cf-field input:focus + label,
+.vt-cf-field textarea:focus + label {
+  top: -4px;
+  font-size: 11px;
+  color: var(--vt-skills-accent);
+  font-weight: 600;
+}
+
+.vt-cf-field__line {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--vt-skills-progress);
+  transition: width 0.3s ease;
+}
+
+.vt-cf-field input:focus ~ .vt-cf-field__line,
+.vt-cf-field textarea:focus ~ .vt-cf-field__line {
+  width: 100%;
+}
+
+.vt-cf-field__req {
+  color: var(--vt-skills-accent-hover);
+}
+
+.vt-cf-field--textarea textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+/* ─── CHECKBOX ─── */
+.vt-cf-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  margin-bottom: 24px;
+  font-size: 13px;
+  color: var(--vt-skills-text-muted);
+}
+
+.vt-cf-checkbox input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.vt-cf-checkbox__box {
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  border: 2px solid var(--vt-skills-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.3s ease, background 0.3s ease;
+  flex-shrink: 0;
+}
+
+.vt-cf-checkbox input:checked + .vt-cf-checkbox__box {
+  border-color: var(--vt-skills-accent);
+  background: var(--vt-skills-accent);
+}
+
+.vt-cf-checkbox__box::after {
+  content: '✓';
+  color: var(--vt-white);
+  font-size: 12px;
+  font-weight: 700;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.vt-cf-checkbox input:checked + .vt-cf-checkbox__box::after {
+  opacity: 1;
+}
+
+.vt-cf-checkbox__text a {
+  color: var(--vt-skills-accent);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.vt-cf-checkbox__text a:hover {
+  color: var(--vt-skills-accent-hover);
+}
+
+/* ─── SUBMIT BUTTON ─── */
+.vt-cf-submit {
+  position: relative;
+  width: 100%;
+  padding: 16px 32px;
+  border-radius: 4px;
+  border: 2px solid transparent;
+  background: var(--vt-skills-progress);
+  color: var(--vt-white);
+  font-family: 'JetBrains Mono', 'Courier New', monospace;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  overflow: hidden;
+  transition: box-shadow 0.3s ease, transform 0.2s ease;
+}
+
+.vt-cf-submit:hover {
+  box-shadow: 0 8px 32px var(--vt-blue-30);
+  transform: translateY(-2px);
+}
+
+.vt-cf-submit__text {
+  position: relative;
+  z-index: 1;
+}
+
+.vt-cf-submit__icon {
+  position: relative;
+  z-index: 1;
+  font-size: 16px;
+  transition: transform 0.3s ease;
+}
+
+.vt-cf-submit:hover .vt-cf-submit__icon {
+  transform: translateX(4px);
+}
+
+.vt-cf-submit__glow {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+  transform: translateX(-100%);
+  transition: transform 0.5s ease;
+}
+
+.vt-cf-submit:hover .vt-cf-submit__glow {
+  transform: translateX(100%);
+}
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 900px) {
+  .vt-cf-wrapper {
+    grid-template-columns: 1fr;
+  }
+  
+  .vt-cf-info {
+    border-right: none;
+    border-bottom: 2px solid var(--vt-skills-border);
+  }
+  
+  .vt-cf-info__bracket {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .vt-cf-shell {
+    padding: 40px 16px;
+  }
+  
+  .vt-cf-form-panel {
+    padding: 32px 20px;
+  }
+  
+  .vt-cf-info {
+    padding: 32px 20px;
+  }
+  
+  .vt-cf-row {
+    grid-template-columns: 1fr;
+  }
+  
+  .vt-cf-info__heading {
+    font-size: 32px;
+  }
+}

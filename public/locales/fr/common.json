@@ -1,0 +1,88 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "blogs": "Blogs",
+    "contact": "Contact"
+  },
+  "social": {
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "facebook": "Facebook",
+    "twitter": "X"
+  },
+  "welcome": {
+    "slides": [
+      {
+        "tag": "Full-Stack",
+        "label": "Construire · Envoyer · Scaler",
+        "sub": "React · Node.js · Python · Web Moderne",
+        "words": ["Construire.", "Envoyer.", "Scaler."]
+      },
+      {
+        "tag": "Design",
+        "label": "Créer · Coder · Créer",
+        "sub": "Interfaces parfaites qui produisent des résultats réels",
+        "words": ["Créer.", "Coder.", "Créer."]
+      },
+      {
+        "tag": "Produit",
+        "label": "Penser · Designer · Livrer",
+        "sub": "Code propre. UX intuitive. Impact durable.",
+        "words": ["Penser.", "Designer.", "Livrer."]
+      }
+    ],
+    "getStarted": "Commencer",
+    "viewProjects": "Voir les Projets",
+    "chips": ["React","Node.js","Python","UI/UX","TypeScript"]
+  },
+  "skills": {
+    "title": "Compétences et Expertise",
+    "subtitle": "Vue d'ensemble complète de mes capacités techniques et professionnelles",
+    "categories": {
+      "languages": {
+        "title": "Langages de Programmation",
+        "skills": {
+          "python": "Python",
+          "javascript": "JavaScript",
+          "typescript": "TypeScript",
+          "cpp": "C++",
+          "htmlCss": "HTML et CSS",
+          "bash": "Bash/Shell"
+        }
+      },
+      "frameworks": {
+        "title": "Frameworks",
+        "skills": {
+          "react": "React.js",
+          "next": "Next.js",
+          "tailwind": "Tailwind CSS"
+        }
+      },
+      "tools": {
+        "title": "Outils et Plateformes",
+        "skills": {
+          "github": "GitHub",
+          "vscode": "VS Code",
+          "figma": "Figma",
+          "aws": "AWS",
+          "gcp": "Google Cloud",
+          "kali": "Kali Linux"
+        }
+      },
+      "soft": {
+        "title": "Compétences Douces",
+        "skills": {
+          "problemSolving": "Résolution de Problèmes",
+          "teamwork": "Travail d'Équipe",
+          "uiDesign": "Design UI",
+          "communication": "Communication",
+          "creativity": "Créativité",
+          "adaptability": "Adaptabilité",
+          "timeManagement": "Gestion du Temps",
+          "remoteWork": "Travail à Distance"
+        }
+      }
+    }
+  },
+  "journey": "Mon Parcours"
+}

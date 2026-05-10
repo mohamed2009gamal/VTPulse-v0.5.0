@@ -1,0 +1,342 @@
+/* ============================================
+   LIGHT MODE OVERRIDE — Blue / Green / White
+   Replace the [data-theme="light"] section in each component
+   ============================================ */
+
+:root {
+  /* Core palette — unchanged */
+  --vt-blue: #2563eb;
+  --vt-blue-20: rgba(37, 99, 235, 0.20);
+  --vt-blue-25: rgba(37, 99, 235, 0.25);
+  --vt-blue-30: rgba(37, 99, 235, 0.30);
+  --vt-blue-35: rgba(37, 99, 235, 0.35);
+  --vt-blue-glow: #3b82f6;
+  --vt-red: #dc2626;
+  --vt-red-glow: #ef4444;
+  --vt-black: #0a0a0a;
+  --vt-black-soft: #141414;
+  --vt-white: #ffffff;
+  --vt-white-soft: #f5f5f5;
+
+  /* NEW: Green accent */
+  --vt-green: #16a34a;
+  --vt-green-glow: #22c55e;
+  --vt-green-20: rgba(22, 163, 74, 0.20);
+}
+
+/* --------------------------------------------
+   NAVBAR — Light Mode
+   -------------------------------------------- */
+[data-theme="light"] {
+  --vt-nav-bg: rgba(255, 255, 255, 0.85);
+  --vt-nav-bg-scrolled: rgba(255, 255, 255, 0.95);
+  --vt-nav-surface: var(--vt-white-soft);
+  --vt-nav-border: var(--vt-blue-20);
+  --vt-nav-border-hover: var(--vt-blue-35);
+  --vt-nav-text: #0a0a0a;
+  --vt-nav-text-muted: rgba(10, 10, 10, 0.45);
+  --vt-nav-accent: var(--vt-blue);
+  --vt-nav-accent-hover: var(--vt-blue-glow);
+  /* Progress bar: Blue → Green (was Blue → Red) */
+  --vt-nav-progress: linear-gradient(90deg, var(--vt-blue), var(--vt-green));
+  --vt-nav-shadow: 0 1px 3px rgba(0, 0, 0, 0.05),
+                   0 8px 24px rgba(0, 0, 0, 0.04);
+  --vt-nav-shadow-scrolled: 0 1px 3px rgba(0, 0, 0, 0.08),
+                            0 12px 40px rgba(0, 0, 0, 0.06);
+}
+
+/* Mobile close hover — Green (was Red) */
+[data-theme="light"] .vt-mobile-close:hover,
+[data-theme="light"] .vt-mobile-close:focus-visible {
+  background: var(--vt-green-20);
+  color: var(--vt-green);
+}
+
+/* --------------------------------------------
+   COOKIES — Light Mode
+   -------------------------------------------- */
+[data-theme="light"] {
+  --vt-cookie-bg: rgba(255, 255, 255, 0.92);
+  --vt-cookie-surface: var(--vt-white-soft);
+  --vt-cookie-border: var(--vt-blue-20);
+  --vt-cookie-border-hover: var(--vt-blue-35);
+  --vt-cookie-text: #0a0a0a;
+  --vt-cookie-text-muted: rgba(10, 10, 10, 0.5);
+  --vt-cookie-accent: var(--vt-blue);
+  --vt-cookie-accent-hover: var(--vt-blue-glow);
+  /* Accent bar: Blue → Green (was Blue → Red) */
+  --vt-cookie-progress: linear-gradient(90deg, var(--vt-blue), var(--vt-green));
+}
+
+/* Accept button — Green (was Red) */
+[data-theme="light"] .vt-cookies-accept {
+  background: linear-gradient(135deg, var(--vt-green), var(--vt-green-glow));
+  box-shadow: 0 4px 12px var(--vt-green-20);
+}
+
+[data-theme="light"] .vt-cookies-accept:hover,
+[data-theme="light"] .vt-cookies-accept:focus-visible {
+  box-shadow: 0 6px 20px var(--vt-green-20);
+}
+
+/* --------------------------------------------
+   FOOTER — Light Mode
+   -------------------------------------------- */
+[data-theme="light"] {
+  --vt-footer-bg: var(--vt-white);
+  --vt-footer-surface: var(--vt-white-soft);
+  --vt-footer-border: var(--vt-blue-20);
+  --vt-footer-border-hover: var(--vt-blue-35);
+  --vt-footer-text: #0a0a0a;
+  --vt-footer-text-muted: rgba(10, 10, 10, 0.45);
+  --vt-footer-accent: var(--vt-blue);
+  --vt-footer-accent-hover: var(--vt-blue-glow);
+  /* Top accent: Blue → Green (was Blue → Red) */
+  --vt-footer-progress: linear-gradient(90deg, var(--vt-blue), var(--vt-green));
+  --vt-footer-shadow: inset 0 1px 0 var(--vt-blue-20);
+}
+
+/* Submit button — Green (was Blue) */
+[data-theme="light"] .vt-form-submit {
+  background: linear-gradient(135deg, var(--vt-green), var(--vt-green-glow));
+  box-shadow: 0 4px 12px var(--vt-green-20);
+}
+
+[data-theme="light"] .vt-form-submit:hover,
+[data-theme="light"] .vt-form-submit:focus-visible {
+  box-shadow: 0 6px 20px var(--vt-green-20);
+}
+
+/* Legal link underline — Green (was Red) */
+[data-theme="light"] .vt-legal-link::after {
+  background: var(--vt-green);
+}
+
+/* --------------------------------------------
+   BACK TO TOP — Light Mode
+   -------------------------------------------- */
+[data-theme="light"] {
+  --vt-btt-bg: var(--vt-white);
+  --vt-btt-border: var(--vt-blue-20);
+  --vt-btt-border-hover: var(--vt-blue-35);
+  --vt-btt-text: #0a0a0a;
+  --vt-btt-text-muted: rgba(10, 10, 10, 0.5);
+  --vt-btt-accent: var(--vt-blue);
+  --vt-btt-accent-hover: var(--vt-blue-glow);
+  --vt-btt-ring: var(--vt-blue-20);
+  --vt-btt-shadow: 0 4px 20px rgba(0, 0, 0, 0.08),
+                   0 0 0 1px var(--vt-btt-border);
+}
+
+/* --------------------------------------------
+   WELCOME SECTION — Light Mode
+   -------------------------------------------- */
+[data-theme="light"] {
+  --vt-ws-overlay: rgba(255, 255, 255, 0.45);
+  --vt-ws-text: #0a0a0a;
+  --vt-ws-text-muted: rgba(10, 10, 10, 0.45);
+  --vt-ws-text-dim: rgba(10, 10, 10, 0.25);
+  --vt-ws-border: var(--vt-blue-20);
+  --vt-ws-border-hover: var(--vt-blue-35);
+  --vt-ws-accent: var(--vt-blue);
+  --vt-ws-accent-hover: var(--vt-blue-glow);
+  --vt-ws-surface: var(--vt-white-soft);
+  --vt-ws-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+}
+
+/* Tag — Green (was Red) */
+[data-theme="light"] .vt-ws-tag {
+  color: var(--vt-green);
+  background: var(--vt-green-20);
+  border-color: rgba(22, 163, 74, 0.3);
+}
+
+/* Stats odd — Green (was Red) */
+[data-theme="light"] .vt-ws-stat:nth-child(odd) .vt-ws-stat-n {
+  color: var(--vt-green) !important;
+}
+
+[data-theme="light"] .vt-ws-stat:nth-child(odd) .vt-ws-stat-line {
+  background: var(--vt-green) !important;
+}
+
+/* Service dot 1 — Green (was Red) */
+[data-theme="light"] .vt-ws-service-item:nth-child(2) .vt-ws-svc-dot {
+  background: var(--vt-green) !important;
+}
+
+/* --------------------------------------------
+   Base Button
+   -------------------------------------------- */
+.vt-back-to-top {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  z-index: 50;
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 50%;
+  border: none;
+  background: var(--vt-btt-bg);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: translateY(20px) scale(0.9);
+  pointer-events: none;
+  transition: opacity 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.3s ease;
+  box-shadow: var(--vt-btt-shadow);
+}
+
+.vt-back-to-top-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+}
+
+/* --------------------------------------------
+   Rings (orbital effect)
+   -------------------------------------------- */
+.vt-back-to-top-ring {
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 1.5px solid var(--vt-btt-ring);
+  opacity: 0;
+  transform: scale(0.9);
+  transition: opacity 0.3s ease, transform 0.3s ease, border-color 0.3s ease;
+}
+
+.vt-back-to-top-ring-2 {
+  inset: -8px;
+  border-width: 1px;
+  border-color: var(--vt-blue-20);
+  transition-delay: 0.05s;
+}
+
+/* Hover state */
+.vt-back-to-top:hover,
+.vt-back-to-top:focus-visible {
+  box-shadow: 0 8px 32px rgba(37, 99, 235, 0.15),
+              0 0 0 1px var(--vt-btt-border-hover),
+              0 0 20px var(--vt-blue-20);
+  transform: translateY(-4px) scale(1.05);
+}
+
+.vt-back-to-top:hover .vt-back-to-top-ring,
+.vt-back-to-top:focus-visible .vt-back-to-top-ring {
+  opacity: 1;
+  transform: scale(1);
+  border-color: var(--vt-blue-30);
+}
+
+.vt-back-to-top:hover .vt-back-to-top-ring-2,
+.vt-back-to-top:focus-visible .vt-back-to-top-ring-2 {
+  opacity: 0.6;
+  transform: scale(1);
+  border-color: var(--vt-blue-25);
+}
+
+.vt-back-to-top:focus-visible {
+  outline: 3px solid var(--vt-blue-30);
+  outline-offset: 4px;
+}
+
+.vt-back-to-top:active {
+  transform: translateY(-2px) scale(0.98);
+  transition-duration: 0.1s;
+}
+
+/* --------------------------------------------
+   Core / Icon
+   -------------------------------------------- */
+.vt-back-to-top-core {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--vt-blue-20), transparent 60%);
+  transition: background 0.3s ease;
+}
+
+.vt-back-to-top:hover .vt-back-to-top-core,
+.vt-back-to-top:focus-visible .vt-back-to-top-core {
+  background: linear-gradient(135deg, var(--vt-blue-30), var(--vt-blue-20));
+}
+
+.vt-back-to-top-icon {
+  color: var(--vt-btt-text-muted);
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.vt-back-to-top:hover .vt-back-to-top-icon,
+.vt-back-to-top:focus-visible .vt-back-to-top-icon {
+  color: var(--vt-btt-accent);
+  transform: translateY(-2px);
+}
+
+/* --------------------------------------------
+   Arrow bounce animation when visible
+   -------------------------------------------- */
+.vt-back-to-top-visible .vt-back-to-top-icon {
+  animation: vt-btt-bounce 2s ease-in-out infinite;
+}
+
+@keyframes vt-btt-bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+.vt-back-to-top-visible:hover .vt-back-to-top-icon {
+  animation: none;
+  transform: translateY(-2px);
+}
+
+/* --------------------------------------------
+   Responsive
+   -------------------------------------------- */
+@media (max-width: 768px) {
+  .vt-back-to-top {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .vt-back-to-top {
+    bottom: 1.25rem;
+    right: 1.25rem;
+    width: 3rem;
+    height: 3rem;
+  }
+}
+
+/* --------------------------------------------
+   Reduced Motion
+   -------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  .vt-back-to-top,
+  .vt-back-to-top-ring,
+  .vt-back-to-top-icon {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+/* --------------------------------------------
+   Print
+   -------------------------------------------- */
+@media print {
+  .vt-back-to-top {
+    display: none !important;
+  }
+}

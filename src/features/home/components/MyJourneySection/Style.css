@@ -1,0 +1,461 @@
+/* ============================================
+   VT Journey Section — Blue/Black/Red (Dark)
+                         Blue/Green/White (Light)
+   Blue opacity: 20% - 35%
+   ============================================ */
+
+:root {
+  /* Core palette */
+  --vt-blue: #2563eb;
+  --vt-blue-20: rgba(37, 99, 235, 0.20);
+  --vt-blue-25: rgba(37, 99, 235, 0.25);
+  --vt-blue-30: rgba(37, 99, 235, 0.30);
+  --vt-blue-35: rgba(37, 99, 235, 0.35);
+  --vt-blue-glow: #3b82f6;
+  --vt-red: #dc2626;
+  --vt-red-glow: #ef4444;
+  --vt-green: #16a34a;
+  --vt-green-glow: #22c55e;
+  --vt-black: #0a0a0a;
+  --vt-black-soft: #141414;
+  --vt-white: #ffffff;
+  --vt-white-soft: #f5f5f5;
+
+  /* Dark mode — Blue / Black / Red */
+  --vt-journey-bg: var(--vt-black);
+  --vt-journey-surface: var(--vt-black-soft);
+  --vt-journey-border: var(--vt-blue-20);
+  --vt-journey-border-hover: var(--vt-blue-35);
+  --vt-journey-text: #f5f5f5;
+  --vt-journey-text-muted: rgba(245, 245, 245, 0.45);
+  --vt-journey-text-dim: rgba(245, 245, 245, 0.25);
+  --vt-journey-accent: var(--vt-blue);
+  --vt-journey-accent-hover: var(--vt-blue-glow);
+  --vt-journey-progress: linear-gradient(90deg, var(--vt-blue), var(--vt-red));
+  --vt-journey-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  --vt-journey-card-bg: rgba(20, 20, 20, 0.8);
+  --vt-journey-timeline: var(--vt-blue-20);
+}
+
+/* Light mode — Blue / Green / White */
+[data-theme="light"] {
+  --vt-journey-bg: var(--vt-white);
+  --vt-journey-surface: var(--vt-white-soft);
+  --vt-journey-border: var(--vt-blue-20);
+  --vt-journey-border-hover: var(--vt-blue-35);
+  --vt-journey-text: #0a0a0a;
+  --vt-journey-text-muted: rgba(10, 10, 10, 0.45);
+  --vt-journey-text-dim: rgba(10, 10, 10, 0.25);
+  --vt-journey-accent: var(--vt-blue);
+  --vt-journey-accent-hover: var(--vt-blue-glow);
+  --vt-journey-progress: linear-gradient(90deg, var(--vt-blue), var(--vt-green));
+  --vt-journey-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+  --vt-journey-card-bg: rgba(245, 245, 245, 0.9);
+  --vt-journey-timeline: var(--vt-blue-20);
+}
+
+/* --------------------------------------------
+   Section Base
+   -------------------------------------------- */
+.vt-journey-section {
+  position: relative;
+  padding: 6rem 0;
+  background: var(--vt-journey-bg);
+  color: var(--vt-journey-text);
+  overflow: hidden;
+}
+
+/* Top accent bar */
+.vt-journey-accent-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--vt-journey-progress);
+}
+
+/* --------------------------------------------
+   Container
+   -------------------------------------------- */
+.vt-journey-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  position: relative;
+  z-index: 2;
+}
+
+/* --------------------------------------------
+   Header
+   -------------------------------------------- */
+.vt-journey-header {
+  text-align: center;
+  margin-bottom: 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.vt-journey-label {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  color: var(--vt-red);
+  padding: 0.375rem 0.875rem;
+  border-radius: 0.375rem;
+  background: rgba(220, 38, 38, 0.1);
+  border: 1px solid rgba(220, 38, 38, 0.2);
+  width: fit-content;
+  margin: 0 auto;
+}
+
+[data-theme="light"] .vt-journey-label {
+  color: var(--vt-green);
+  background: rgba(22, 163, 74, 0.1);
+  border-color: rgba(22, 163, 74, 0.2);
+}
+
+.vt-journey-title {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  margin: 0;
+}
+
+.vt-title-bracket {
+  color: var(--vt-blue);
+  opacity: 0.5;
+}
+
+.vt-title-word {
+  color: var(--vt-journey-text);
+}
+
+.vt-title-divider {
+  color: var(--vt-journey-text-muted);
+  margin: 0 0.25rem;
+}
+
+.vt-title-red {
+  color: var(--vt-red);
+}
+
+[data-theme="light"] .vt-title-red {
+  color: var(--vt-green);
+}
+
+.vt-title-blue {
+  background: linear-gradient(135deg, var(--vt-blue), var(--vt-blue-glow));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.vt-journey-subtitle {
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  color: var(--vt-journey-text-muted);
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+/* --------------------------------------------
+   Tabs
+   -------------------------------------------- */
+.vt-journey-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 3rem;
+}
+
+.vt-journey-tab {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  padding: 0.875rem 1.5rem;
+  border-radius: 0.625rem;
+  border: 1px solid var(--vt-journey-border);
+  background: transparent;
+  color: var(--vt-journey-text-muted);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.vt-journey-tab:hover {
+  border-color: var(--vt-journey-border-hover);
+  background: var(--vt-blue-20);
+  color: var(--vt-journey-text);
+}
+
+.vt-journey-tab:focus-visible {
+  outline: 3px solid var(--vt-blue-30);
+  outline-offset: 3px;
+}
+
+.vt-tab-on {
+  background: var(--vt-journey-card-bg);
+  color: var(--vt-journey-text);
+  border-color: var(--vt-journey-accent);
+  box-shadow: 0 4px 16px var(--vt-blue-20);
+}
+
+.vt-tab-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.vt-tab-text {
+  position: relative;
+  z-index: 1;
+}
+
+.vt-tab-indicator {
+  position: absolute;
+  bottom: 0;
+  left: 1rem;
+  right: 1rem;
+  height: 2px;
+  border-radius: 999px;
+  background: var(--vt-journey-accent);
+}
+
+/* Education tab indicator — red (dark) / green (light) */
+.vt-journey-tab:first-child .vt-tab-indicator {
+  background: var(--vt-red);
+}
+
+[data-theme="light"] .vt-journey-tab:first-child .vt-tab-indicator {
+  background: var(--vt-green);
+}
+
+/* Experience tab indicator — blue */
+.vt-journey-tab:last-child .vt-tab-indicator {
+  background: var(--vt-blue);
+}
+
+/* --------------------------------------------
+   Timeline
+   -------------------------------------------- */
+.vt-timeline {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.vt-timeline-line {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(
+    to bottom,
+    var(--vt-journey-timeline),
+    var(--vt-journey-border-hover),
+    var(--vt-journey-timeline)
+  );
+  transform: translateX(-50%);
+}
+
+.vt-timeline-cards {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* --------------------------------------------
+   Timeline Card
+   -------------------------------------------- */
+.vt-timeline-card {
+  position: relative;
+  width: calc(50% - 2rem);
+  padding: 1.75rem;
+  border-radius: 1rem;
+  background: var(--vt-journey-card-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--vt-journey-border);
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.vt-timeline-card:nth-child(odd) {
+  margin-right: auto;
+  margin-left: 0;
+}
+
+.vt-timeline-card:nth-child(even) {
+  margin-left: auto;
+  margin-right: 0;
+}
+
+.vt-timeline-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--vt-journey-shadow);
+  border-color: var(--vt-journey-border-hover);
+}
+
+/* Accent bar */
+.vt-card-accent {
+  position: absolute;
+  top: 0;
+  left: 1.75rem;
+  right: 1.75rem;
+  height: 3px;
+  border-radius: 0 0 999px 999px;
+}
+
+/* Marker dot */
+.vt-card-marker {
+  position: absolute;
+  top: 50%;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 3px solid;
+  transform: translateY(-50%);
+  z-index: 2;
+}
+
+.vt-timeline-card:nth-child(odd) .vt-card-marker {
+  right: -2.5rem;
+}
+
+.vt-timeline-card:nth-child(even) .vt-card-marker {
+  left: -2.5rem;
+}
+
+/* Index */
+.vt-card-index {
+  position: absolute;
+  top: 1rem;
+  right: 1.25rem;
+  font-size: 2.5rem;
+  font-weight: 900;
+  line-height: 1;
+  opacity: 0.08;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Content */
+.vt-card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.vt-card-year {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--vt-journey-text-muted);
+}
+
+.vt-card-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--vt-journey-text);
+  margin: 0;
+}
+
+.vt-card-org {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--vt-journey-accent);
+  margin: 0;
+}
+
+.vt-card-desc {
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--vt-journey-text-muted);
+  margin: 0.5rem 0 0;
+}
+
+/* Corner accent */
+.vt-card-corner {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 40px;
+  height: 40px;
+  opacity: 0.1;
+  border-radius: 1rem 0 0 0;
+  clip-path: polygon(100% 0, 0 100%, 100% 100%);
+}
+
+/* --------------------------------------------
+   Corner Accent
+   -------------------------------------------- */
+.vt-journey-corner {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 300px;
+  height: 300px;
+  background: linear-gradient(315deg, var(--vt-blue-20), transparent 60%);
+  pointer-events: none;
+  opacity: 0.5;
+}
+
+/* --------------------------------------------
+   Responsive
+   -------------------------------------------- */
+@media (max-width: 768px) {
+  .vt-journey-section {
+    padding: 4rem 0;
+  }
+
+  .vt-journey-container {
+    padding: 0 1rem;
+  }
+
+  .vt-timeline-line {
+    left: 1rem;
+  }
+
+  .vt-timeline-card {
+    width: calc(100% - 3rem);
+    margin-left: 2.5rem !important;
+    margin-right: 0 !important;
+  }
+
+  .vt-card-marker {
+    left: -2.25rem !important;
+    right: auto !important;
+  }
+
+  .vt-journey-tabs {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .vt-journey-tab {
+    justify-content: center;
+  }
+}
+
+/* --------------------------------------------
+   Reduced Motion
+   -------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  .vt-timeline-card,
+  .vt-journey-tab {
+    transition: none !important;
+  }
+
+  .vt-timeline-card:hover {
+    transform: none;
+  }
+}

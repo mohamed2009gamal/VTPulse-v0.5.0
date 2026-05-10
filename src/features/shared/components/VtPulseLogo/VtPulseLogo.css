@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&display=swap');
+
+.vtpulse-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.vtpulse-logo__hex-wrap {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.vtpulse-logo__hex-wrap svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.vtpulse-logo__spin1 {
+  transform-origin: 24px 24px;
+  animation: navbar-logo-spin 14s linear infinite;
+}
+
+.vtpulse-logo__vt-text {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Orbitron', monospace;
+  color: #fff;
+  text-shadow: 0 0 12px #1e8cff;
+}
+
+.vtpulse-logo__vt-text span {
+  color: #1e8cff;
+}
+
+.vtpulse-logo--light .vtpulse-logo__vt-text {
+  color: #006eff;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+.vtpulse-logo--light .vtpulse-logo__vt-text span {
+  color: #02ff2c;
+}
+
+.vtpulse-logo__pulse-text {
+  display: block;
+  font-family: 'Orbitron', monospace;
+  line-height: 1;
+  color: #ff2828;
+  text-shadow: 0 0 10px rgba(255, 40, 40, 0.5);
+}
+
+.vtpulse-logo--light .vtpulse-logo__pulse-text {
+  color: #00ff64;
+  text-shadow: 0 0 10px rgba(0, 255, 100, 0.5);
+}
+
+.vtpulse-logo__ecg-mark {
+  display: block;
+  margin-top: 2px;
+}
+
+.vtpulse-logo__ecg-glow {
+  opacity: 0.38;
+  filter: blur(1.2px);
+}
+
+.vtpulse-logo__ecg-line {
+  stroke-dasharray: 160;
+  stroke-dashoffset: 160;
+  animation: navbar-ecg-draw 2.4s ease-in-out infinite;
+}
+
+@keyframes navbar-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes navbar-ecg-draw {
+  0%,
+  12% {
+    stroke-dashoffset: 160;
+  }
+
+  38%,
+  72% {
+    stroke-dashoffset: 0;
+  }
+
+  100% {
+    stroke-dashoffset: -160;
+  }
+}

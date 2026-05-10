@@ -1,0 +1,117 @@
+{
+  "nav": {
+    "home": "Home",
+    "blogs": "Blogs", 
+    "contact": "Contact"
+  },
+  "social": {
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "facebook": "Facebook",
+    "twitter": "X"
+  },
+  "welcome": {
+    "slides": [
+      {
+        "tag": "Full-Stack",
+        "label": "Build · Ship · Scale",
+        "sub": "React · Node.js · Python · Modern Web",
+        "words": ["Build.", "Ship.", "Scale."]
+      },
+      {
+        "tag": "Design",
+        "label": "Craft · Code · Create",
+        "sub": "Pixel-perfect UIs that drive real results",
+        "words": ["Craft.", "Code.", "Create."]
+      },
+      {
+        "tag": "Product",
+        "label": "Think · Design · Deliver",
+        "sub": "Clean code. Intuitive UX. Lasting impact.",
+        "words": ["Think.", "Design.", "Deliver."]
+      }
+    ],
+    "getStarted": "Get Started",
+    "viewProjects": "View Projects",
+    "chips": ["React","Node.js","Python","UI/UX","TypeScript"]
+  },
+  "skills": {
+    "title": "Skills & Expertise",
+    "subtitle": "A comprehensive overview of my technical and professional capabilities",
+    "categories": {
+      "languages": {
+        "title": "Programming Languages",
+        "skills": {
+          "python": "Python",
+          "javascript": "JavaScript",
+          "typescript": "TypeScript",
+          "cpp": "C++",
+          "htmlCss": "HTML & CSS",
+          "bash": "Bash/Shell"
+        }
+      },
+      "frameworks": {
+        "title": "Frameworks",
+        "skills": {
+          "react": "React.js",
+          "next": "Next.js",
+          "tailwind": "Tailwind CSS"
+        }
+      },
+      "tools": {
+        "title": "Tools & Platforms",
+        "skills": {
+          "github": "GitHub",
+          "vscode": "VS Code",
+          "figma": "Figma",
+          "aws": "AWS",
+          "gcp": "Google Cloud",
+          "kali": "Kali Linux"
+        }
+      },
+      "soft": {
+        "title": "Soft Skills",
+        "skills": {
+          "problemSolving": "Problem Solving",
+          "teamwork": "Teamwork",
+          "uiDesign": "UI Design",
+          "communication": "Communication",
+          "creativity": "Creativity",
+          "adaptability": "Adaptability",
+          "timeManagement": "Time Management",
+          "remoteWork": "Remote Work"
+        }
+      }
+    }
+  },
+  "journey": "My Journey",
+  "footer": {
+    "kicker": "Built for clean UI, to improve user experience",
+    "contact": "mohamedgamal2512009@gmail.com",
+    "newsletter": {
+      "title": "Newsletter",
+      "subtitle": "Get the next product note before it lands on the site.",
+      "desc": "Leave your name and email to receive short updates about portfolio improvements, blog releases, and dashboard work.",
+      "name": "Your name",
+      "email": "Email address",
+      "submit": "Subscribe now",
+      "sending": "Sending...",
+      "success": "Thanks. Check your email for the update.",
+      "error": "Something went wrong."
+    },
+    "rights": "{currentYear} VenomTech. All rights reserved.",
+    "bottomLinks": {
+      "contact": "Contact",
+      "blogs": "Blogs",
+      "privacy": "Privacy policy"
+    },
+    "focus": {
+      "title": "Focus",
+      "items": ["Portfolio experiences", "User experience design", "Blog publishing flow", "Responsive UI systems"]
+    },
+    "navigate": {
+      "title": "Navigate"
+    }
+  }
+}
+

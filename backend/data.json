@@ -1,0 +1,404 @@
+{
+  "admins": [
+    {
+      "_id": "c9f763433f4680caae1d60dd",
+      "email": "admin@portfolio.com",
+      "password": "$2b$10$59aNMY43wTG8hJf1bPeXpOiF4cm6Am1vanSVewFlMn45o8AGdl9oW",
+      "name": "Administrator",
+      "localAllowed": true,
+      "googleAllowed": true,
+      "approvalStatus": "approved",
+      "deletedAt": null
+    },
+    {
+      "_id": "998955fe08373fa1135993b9",
+      "email": "mohamedgamal2512009@gmail.com",
+      "password": "$2b$10$GNhSAkQPrQ8argrVRGBRNelV64TF8KsONgEFPDvbeY/THdd7gwfiy",
+      "name": "Mohamed Gamal",
+      "localAllowed": true,
+      "googleAllowed": true,
+      "approvalStatus": "approved",
+      "deletedAt": null
+    }
+  ],
+  "visits": [
+    {
+      "_id": "d64a73e5392b6628ad5d67e0",
+      "path": "/",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"
+    },
+    {
+      "_id": "42cf69a249d39e93eca55fd1",
+      "path": "/",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"
+    },
+    {
+      "_id": "823c8a9e16b61015b230f521",
+      "path": "/blogs",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"
+    },
+    {
+      "_id": "32ea3afdc17e8fb9b54191da",
+      "path": "/",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"
+    },
+    {
+      "_id": "400413dff004b7f4aebf7797",
+      "path": "/ContactUs",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"
+    },
+    {
+      "_id": "8ff41cceab44cbf6ab20f117",
+      "path": "/",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"
+    },
+    {
+      "_id": "91bb83b1e050b774112124f6",
+      "path": "/",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"
+    },
+    {
+      "_id": "31d2ea243e704e92c8fb1394",
+      "path": "/blogs",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"
+    },
+    {
+      "_id": "f68dfb299a0904c70f071ec6",
+      "path": "/",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"
+    },
+    {
+      "_id": "64eac5ecccb430b3ba4a4601",
+      "path": "/ContactUs",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"
+    },
+    {
+      "_id": "fa4202dc1211fdd466ac351d",
+      "path": "/",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"
+    },
+    {
+      "_id": "028beb27c985daa34cc7abbf",
+      "path": "/",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"
+    },
+    {
+      "_id": "68306457a958e2119665d6cf",
+      "path": "/",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"
+    },
+    {
+      "_id": "599551001f693dc22007c6b1",
+      "path": "/",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"
+    },
+    {
+      "_id": "a3ba3619122f0d819d9495c8",
+      "path": "/",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"
+    },
+    {
+      "_id": "59e564dc245afe921ee6f23c",
+      "path": "/",
+      "ip": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0"
+    }
+  ],
+  "clicks": [
+    {
+      "_id": "3c014c76cab9c1c717a9806d",
+      "element": "a | GitHub | href:https://github.com/mohamed2009gamal",
+      "path": "/"
+    },
+    {
+      "_id": "0c95e345bec535acbb7f1901",
+      "element": "button | All",
+      "path": "/blogs"
+    },
+    {
+      "_id": "cd0ac30a460f9c03234f05bf",
+      "element": "button | All",
+      "path": "/blogs"
+    },
+    {
+      "_id": "a8dd26fed76f0f764c098b68",
+      "element": "button | All",
+      "path": "/blogs"
+    },
+    {
+      "_id": "b8af9eafc490f213c6e6cf3e",
+      "element": "a | Home | href:/",
+      "path": "/blogs"
+    },
+    {
+      "_id": "8adbc9e1946f451df84f8bcd",
+      "element": "button | Contact Me",
+      "path": "/"
+    },
+    {
+      "_id": "e4a140bc6f4831a1e2dec89b",
+      "element": "a | Home | href:/",
+      "path": "/ContactUs"
+    },
+    {
+      "_id": "8e43769fe31bad2cb307746c",
+      "element": "button | Open ChatGPT Assistant",
+      "path": "/"
+    },
+    {
+      "_id": "6a059e9070e5164cefc8ea90",
+      "element": "button | Scroll to top",
+      "path": "/"
+    },
+    {
+      "_id": "d5f8f1a4958efdc641bcdb55",
+      "element": "button | Switch to light theme",
+      "path": "/"
+    },
+    {
+      "_id": "c6c5757b367176accd7d7372",
+      "element": "button | Switch to dark theme",
+      "path": "/"
+    },
+    {
+      "_id": "2ad7091ce3b25371d3ba5fdb",
+      "element": "button | Switch to light theme",
+      "path": "/"
+    },
+    {
+      "_id": "82bdb6c38773f7c93133cf9a",
+      "element": "button | Switch to dark theme",
+      "path": "/"
+    },
+    {
+      "_id": "55898e6ff06ffbdcb7b96b40",
+      "element": "button | Switch to light theme",
+      "path": "/"
+    },
+    {
+      "_id": "11741e7f1fd317e080c55a6f",
+      "element": "button | Switch to dark theme",
+      "path": "/"
+    },
+    {
+      "_id": "f4af17fd8a39c733c958c4af",
+      "element": "button | Switch to light theme",
+      "path": "/"
+    },
+    {
+      "_id": "feda21d4aec5589cd565b2c6",
+      "element": "button | Switch to dark theme",
+      "path": "/"
+    },
+    {
+      "_id": "9a8fcf37c16bea5147e6ae0c",
+      "element": "button | Switch to light theme",
+      "path": "/"
+    },
+    {
+      "_id": "d495be530e6b3a5680cb2fbb",
+      "element": "button | Switch to dark theme",
+      "path": "/"
+    },
+    {
+      "_id": "1eae86e4fc7876189ffc75ae",
+      "element": "button | Switch to light theme",
+      "path": "/"
+    },
+    {
+      "_id": "19d5b667a3729249014b8f1f",
+      "element": "button | Switch to dark theme",
+      "path": "/"
+    },
+    {
+      "_id": "853dfd999fcaa23775ba2b9e",
+      "element": "button | Switch to light theme",
+      "path": "/"
+    },
+    {
+      "_id": "11c5d0eda5dd99dcdcc3cc00",
+      "element": "button | Switch to dark theme",
+      "path": "/"
+    },
+    {
+      "_id": "b4b06a6685fa5f0f1c20bd01",
+      "element": "button | Toggle navigation menu",
+      "path": "/"
+    },
+    {
+      "_id": "b699997e2f1d6d8a6fc58c69",
+      "element": "button | Toggle navigation menu",
+      "path": "/"
+    },
+    {
+      "_id": "37c6f544836c90d1a3aef5c3",
+      "element": "button | Toggle navigation menu",
+      "path": "/"
+    },
+    {
+      "_id": "23d3c4c460ad8e63fe9a466e",
+      "element": "button | Toggle navigation menu",
+      "path": "/"
+    },
+    {
+      "_id": "5b62ac2a9328b05d0f19281a",
+      "element": "a | Blogs | href:/blogs",
+      "path": "/"
+    },
+    {
+      "_id": "f40781a2c60a297e7ef7344d",
+      "element": "a | Home | href:/",
+      "path": "/blogs"
+    },
+    {
+      "_id": "0fdd975227eb587e01a6f652",
+      "element": "a | Contact | href:/ContactUs",
+      "path": "/"
+    },
+    {
+      "_id": "ab7ec72fbc2b652e12aca7af",
+      "element": "a | Home | href:/",
+      "path": "/ContactUs"
+    },
+    {
+      "_id": "6b9248202f4b9c46e438c538",
+      "element": "button | Open ChatGPT Assistant",
+      "path": "/"
+    },
+    {
+      "_id": "2574229c87ccd6b129146ad9",
+      "element": "button | Open ChatGPT Assistant",
+      "path": "/"
+    },
+    {
+      "_id": "899d2640ea615b343fdb5699",
+      "element": "a | Home | href:/",
+      "path": "/"
+    },
+    {
+      "_id": "d10c98bab524dc7aef2c78ae",
+      "element": "button | Subscribe now",
+      "path": "/"
+    },
+    {
+      "_id": "1ca4c8c6cdde1e0108d67096",
+      "element": "a | Dashboard | href:/admin",
+      "path": "/"
+    },
+    {
+      "_id": "56cbbbdb04ae6f96efc17eb4",
+      "element": "button | Switch to light theme",
+      "path": "/"
+    },
+    {
+      "_id": "a273cd5b416fae823f3d0668",
+      "element": "a | Dashboard | href:/admin",
+      "path": "/"
+    },
+    {
+      "_id": "8a53f30358ef90584df84821",
+      "element": "button | Switch to dark theme",
+      "path": "/"
+    }
+  ],
+  "adminaudits": [
+    {
+      "_id": "2d2c9492508fffbc75174bd6",
+      "adminEmail": "admin@portfolio.com",
+      "actorEmail": "admin@portfolio.com",
+      "action": "login",
+      "loginMethod": "local",
+      "details": {}
+    },
+    {
+      "_id": "c24f8cc2f58156cd432e811c",
+      "adminEmail": "admin@portfolio.com",
+      "actorEmail": "admin@portfolio.com",
+      "action": "login",
+      "loginMethod": "local",
+      "details": {}
+    },
+    {
+      "_id": "bf09e6953f67c49a3e069ee8",
+      "adminEmail": "mohamedgamal2512009@gmail.com",
+      "actorEmail": "mohamedgamal2512009@gmail.com",
+      "action": "login",
+      "loginMethod": "local",
+      "details": {}
+    },
+    {
+      "_id": "f94dc19a45d0e59a21ed3686",
+      "adminEmail": "mohamedgamal2512009@gmail.com",
+      "actorEmail": "mohamedgamal2512009@gmail.com",
+      "action": "login",
+      "loginMethod": "local",
+      "details": {}
+    },
+    {
+      "_id": "ddfb06ee9b52553d593d9f21",
+      "adminEmail": "mohamedgamal2512009@gmail.com",
+      "actorEmail": "mohamedgamal2512009@gmail.com",
+      "action": "login",
+      "loginMethod": "local",
+      "details": {}
+    }
+  ],
+  "messages": [],
+  "cookieconsents": [],
+  "blogs": [
+    {
+      "_id": "ee8f1e6771e09b641084f6e6",
+      "title": "lkuyutyrte",
+      "content": "tyrterwe",
+      "images": [],
+      "videos": [],
+      "website": "",
+      "date": "2026-04-10T17:40:18.836Z",
+      "publisher": {
+        "name": "Admin",
+        "avatar": "/uploads/1775842818815-238999175.jpeg"
+      }
+    },
+    {
+      "_id": "7a97745aec1f7d8f2ba03981",
+      "title": "iuyt",
+      "content": "iou",
+      "images": [],
+      "videos": [],
+      "website": "",
+      "date": "2026-04-10T17:40:29.260Z",
+      "publisher": {
+        "name": "Admin",
+        "avatar": null
+      }
+    },
+    {
+      "_id": "238f53aca0bd1ee4f6d15626",
+      "title": "tyrjhtegrw",
+      "content": "utyrhterwe",
+      "images": [],
+      "videos": [],
+      "website": "",
+      "date": "2026-04-10T17:41:07.342Z",
+      "publisher": {
+        "name": "Admin",
+        "avatar": "/uploads/1775842867333-874119159.jpeg"
+      }
+    }
+  ]
+}

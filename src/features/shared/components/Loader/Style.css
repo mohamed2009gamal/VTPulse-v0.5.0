@@ -1,0 +1,449 @@
+/* ============================================
+   LIGHT MODE OVERRIDE — Blue / Green / White
+   Replace the [data-theme="light"] section in each component
+   ============================================ */
+
+:root {
+  /* Core palette — unchanged */
+  --vt-blue: #2563eb;
+  --vt-blue-20: rgba(37, 99, 235, 0.20);
+  --vt-blue-25: rgba(37, 99, 235, 0.25);
+  --vt-blue-30: rgba(37, 99, 235, 0.30);
+  --vt-blue-35: rgba(37, 99, 235, 0.35);
+  --vt-blue-glow: #3b82f6;
+  --vt-red: #dc2626;
+  --vt-red-glow: #ef4444;
+  --vt-black: #0a0a0a;
+  --vt-black-soft: #141414;
+  --vt-white: #ffffff;
+  --vt-white-soft: #f5f5f5;
+
+  /* NEW: Green accent */
+  --vt-green: #16a34a;
+  --vt-green-glow: #22c55e;
+  --vt-green-20: rgba(22, 163, 74, 0.20);
+}
+
+/* --------------------------------------------
+   NAVBAR — Light Mode
+   -------------------------------------------- */
+[data-theme="light"] {
+  --vt-nav-bg: rgba(255, 255, 255, 0.85);
+  --vt-nav-bg-scrolled: rgba(255, 255, 255, 0.95);
+  --vt-nav-surface: var(--vt-white-soft);
+  --vt-nav-border: var(--vt-blue-20);
+  --vt-nav-border-hover: var(--vt-blue-35);
+  --vt-nav-text: #0a0a0a;
+  --vt-nav-text-muted: rgba(10, 10, 10, 0.45);
+  --vt-nav-accent: var(--vt-blue);
+  --vt-nav-accent-hover: var(--vt-blue-glow);
+  /* Progress bar: Blue → Green (was Blue → Red) */
+  --vt-nav-progress: linear-gradient(90deg, var(--vt-blue), var(--vt-green));
+  --vt-nav-shadow: 0 1px 3px rgba(0, 0, 0, 0.05),
+                   0 8px 24px rgba(0, 0, 0, 0.04);
+  --vt-nav-shadow-scrolled: 0 1px 3px rgba(0, 0, 0, 0.08),
+                            0 12px 40px rgba(0, 0, 0, 0.06);
+}
+
+/* Mobile close hover — Green (was Red) */
+[data-theme="light"] .vt-mobile-close:hover,
+[data-theme="light"] .vt-mobile-close:focus-visible {
+  background: var(--vt-green-20);
+  color: var(--vt-green);
+}
+
+/* --------------------------------------------
+   COOKIES — Light Mode
+   -------------------------------------------- */
+[data-theme="light"] {
+  --vt-cookie-bg: rgba(255, 255, 255, 0.92);
+  --vt-cookie-surface: var(--vt-white-soft);
+  --vt-cookie-border: var(--vt-blue-20);
+  --vt-cookie-border-hover: var(--vt-blue-35);
+  --vt-cookie-text: #0a0a0a;
+  --vt-cookie-text-muted: rgba(10, 10, 10, 0.5);
+  --vt-cookie-accent: var(--vt-blue);
+  --vt-cookie-accent-hover: var(--vt-blue-glow);
+  /* Accent bar: Blue → Green (was Blue → Red) */
+  --vt-cookie-progress: linear-gradient(90deg, var(--vt-blue), var(--vt-green));
+}
+
+/* Accept button — Green (was Red) */
+[data-theme="light"] .vt-cookies-accept {
+  background: linear-gradient(135deg, var(--vt-green), var(--vt-green-glow));
+  box-shadow: 0 4px 12px var(--vt-green-20);
+}
+
+[data-theme="light"] .vt-cookies-accept:hover,
+[data-theme="light"] .vt-cookies-accept:focus-visible {
+  box-shadow: 0 6px 20px var(--vt-green-20);
+}
+
+/* --------------------------------------------
+   FOOTER — Light Mode
+   -------------------------------------------- */
+[data-theme="light"] {
+  --vt-footer-bg: var(--vt-white);
+  --vt-footer-surface: var(--vt-white-soft);
+  --vt-footer-border: var(--vt-blue-20);
+  --vt-footer-border-hover: var(--vt-blue-35);
+  --vt-footer-text: #0a0a0a;
+  --vt-footer-text-muted: rgba(10, 10, 10, 0.45);
+  --vt-footer-accent: var(--vt-blue);
+  --vt-footer-accent-hover: var(--vt-blue-glow);
+  /* Top accent: Blue → Green (was Blue → Red) */
+  --vt-footer-progress: linear-gradient(90deg, var(--vt-blue), var(--vt-green));
+  --vt-footer-shadow: inset 0 1px 0 var(--vt-blue-20);
+}
+
+/* Submit button — Green (was Blue) */
+[data-theme="light"] .vt-form-submit {
+  background: linear-gradient(135deg, var(--vt-green), var(--vt-green-glow));
+  box-shadow: 0 4px 12px var(--vt-green-20);
+}
+
+[data-theme="light"] .vt-form-submit:hover,
+[data-theme="light"] .vt-form-submit:focus-visible {
+  box-shadow: 0 6px 20px var(--vt-green-20);
+}
+
+/* Legal link underline — Green (was Red) */
+[data-theme="light"] .vt-legal-link::after {
+  background: var(--vt-green);
+}
+
+/* --------------------------------------------
+   BACK TO TOP — Light Mode
+   -------------------------------------------- */
+[data-theme="light"] {
+  --vt-btt-bg: var(--vt-white);
+  --vt-btt-border: var(--vt-blue-20);
+  --vt-btt-border-hover: var(--vt-blue-35);
+  --vt-btt-text: #0a0a0a;
+  --vt-btt-text-muted: rgba(10, 10, 10, 0.5);
+  --vt-btt-accent: var(--vt-blue);
+  --vt-btt-accent-hover: var(--vt-blue-glow);
+  --vt-btt-ring: var(--vt-blue-20);
+  --vt-btt-shadow: 0 4px 20px rgba(0, 0, 0, 0.08),
+                   0 0 0 1px var(--vt-btt-border);
+}
+
+/* --------------------------------------------
+   WELCOME SECTION — Light Mode
+   -------------------------------------------- */
+[data-theme="light"] {
+  --vt-ws-overlay: rgba(255, 255, 255, 0.45);
+  --vt-ws-text: #0a0a0a;
+  --vt-ws-text-muted: rgba(10, 10, 10, 0.45);
+  --vt-ws-text-dim: rgba(10, 10, 10, 0.25);
+  --vt-ws-border: var(--vt-blue-20);
+  --vt-ws-border-hover: var(--vt-blue-35);
+  --vt-ws-accent: var(--vt-blue);
+  --vt-ws-accent-hover: var(--vt-blue-glow);
+  --vt-ws-surface: var(--vt-white-soft);
+  --vt-ws-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+}
+
+/* Tag — Green (was Red) */
+[data-theme="light"] .vt-ws-tag {
+  color: var(--vt-green);
+  background: var(--vt-green-20);
+  border-color: rgba(22, 163, 74, 0.3);
+}
+
+/* Stats odd — Green (was Red) */
+[data-theme="light"] .vt-ws-stat:nth-child(odd) .vt-ws-stat-n {
+  color: var(--vt-green) !important;
+}
+
+[data-theme="light"] .vt-ws-stat:nth-child(odd) .vt-ws-stat-line {
+  background: var(--vt-green) !important;
+}
+
+/* Service dot 1 — Green (was Red) */
+[data-theme="light"] .vt-ws-service-item:nth-child(2) .vt-ws-svc-dot {
+  background: var(--vt-green) !important;
+}
+
+/* --------------------------------------------
+   Overlay Variants
+   -------------------------------------------- */
+.vt-loader-overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  background: var(--vt-loader-bg);
+  backdrop-filter: blur(24px) saturate(0.8);
+  -webkit-backdrop-filter: blur(24px) saturate(0.8);
+}
+
+.vt-loader-overlay.vt-loader-minimal {
+  position: relative;
+  background: transparent;
+  backdrop-filter: none;
+}
+
+.vt-loader-overlay.vt-loader-fullscreen {
+  background: radial-gradient(ellipse at center, rgba(15, 23, 42, 0.98) 0%, rgba(2, 6, 23, 1) 100%);
+}
+
+/* --------------------------------------------
+   Container
+   -------------------------------------------- */
+.vt-loader-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  padding: 3rem;
+  position: relative;
+}
+
+/* --------------------------------------------
+   Pulse Wrapper & Rings
+   -------------------------------------------- */
+.vt-pulse-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.vt-pulse-ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 1.5px solid transparent;
+  will-change: transform, opacity;
+}
+
+.vt-pulse-ring-1 {
+  border-color: var(--vt-loader-ring-1);
+  animation: vt-orbit-1 3s linear infinite;
+  box-shadow: 0 0 20px var(--vt-loader-ring-1), inset 0 0 20px var(--vt-loader-ring-1);
+}
+
+.vt-pulse-ring-2 {
+  border-color: var(--vt-loader-ring-2);
+  animation: vt-orbit-2 3s linear infinite;
+  animation-delay: -1s;
+  box-shadow: 0 0 20px var(--vt-loader-ring-2), inset 0 0 20px var(--vt-loader-ring-2);
+}
+
+.vt-pulse-ring-3 {
+  border-color: var(--vt-loader-ring-3);
+  animation: vt-orbit-3 3s linear infinite;
+  animation-delay: -2s;
+  box-shadow: 0 0 20px var(--vt-loader-ring-3), inset 0 0 20px var(--vt-loader-ring-3);
+}
+
+/* Core */
+.vt-pulse-core {
+  position: relative;
+  border-radius: 50%;
+  background: conic-gradient(
+    from 0deg,
+    var(--vt-loader-accent),
+    var(--vt-loader-secondary),
+    var(--vt-loader-accent-glow),
+    var(--vt-loader-accent)
+  );
+  animation: vt-core-spin 4s linear infinite;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 30px var(--vt-loader-accent), 0 0 60px var(--vt-loader-ring-1);
+}
+
+.vt-pulse-core-inner {
+  width: 60%;
+  height: 60%;
+  border-radius: 50%;
+  background: var(--vt-loader-bg);
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+/* --------------------------------------------
+   Typography
+   -------------------------------------------- */
+.vt-loader-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  text-align: center;
+}
+
+.vt-loader-label {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--vt-loader-text);
+  text-transform: uppercase;
+  background: linear-gradient(135deg, var(--vt-loader-text) 0%, var(--vt-loader-accent-glow) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.vt-loader-subtext {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--vt-loader-muted);
+  letter-spacing: 0.05em;
+}
+
+/* --------------------------------------------
+   Progress Track
+   -------------------------------------------- */
+.vt-progress-track {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  max-width: 280px;
+}
+
+.vt-progress-bar {
+  flex: 1;
+  height: 3px;
+  border-radius: 999px;
+  background: var(--vt-loader-glass);
+  position: relative;
+  overflow: visible;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.vt-progress-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--vt-loader-accent), var(--vt-loader-secondary));
+  transform-origin: left;
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+  box-shadow: 0 0 10px var(--vt-loader-accent);
+}
+
+.vt-progress-glow {
+  position: absolute;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--vt-loader-accent-glow);
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 12px var(--vt-loader-accent-glow), 0 0 24px var(--vt-loader-accent);
+  transition: left 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.vt-progress-text {
+  font-size: 0.75rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--vt-loader-accent-glow);
+  min-width: 2.5rem;
+  text-align: right;
+}
+
+/* --------------------------------------------
+   Decorative Particles
+   -------------------------------------------- */
+.vt-loader-particles {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.vt-particle {
+  position: absolute;
+  bottom: -4px;
+  width: 2px;
+  height: 2px;
+  border-radius: 50%;
+  background: var(--vt-loader-accent);
+  opacity: 0;
+  animation: vt-particle-rise 4s ease-out infinite;
+}
+
+/* --------------------------------------------
+   Keyframes
+   -------------------------------------------- */
+@keyframes vt-orbit-1 {
+  0%   { transform: rotateX(60deg) rotateY(0deg) rotateZ(0deg); }
+  100% { transform: rotateX(60deg) rotateY(0deg) rotateZ(360deg); }
+}
+
+@keyframes vt-orbit-2 {
+  0%   { transform: rotateX(60deg) rotateY(120deg) rotateZ(0deg); }
+  100% { transform: rotateX(60deg) rotateY(120deg) rotateZ(360deg); }
+}
+
+@keyframes vt-orbit-3 {
+  0%   { transform: rotateX(60deg) rotateY(240deg) rotateZ(0deg); }
+  100% { transform: rotateX(60deg) rotateY(240deg) rotateZ(360deg); }
+}
+
+@keyframes vt-core-spin {
+  0%   { transform: rotate(0deg); filter: hue-rotate(0deg); }
+  100% { transform: rotate(360deg); filter: hue-rotate(30deg); }
+}
+
+@keyframes vt-particle-rise {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.8;
+  }
+  90% {
+    opacity: 0.3;
+  }
+  100% {
+    transform: translateY(-120px) scale(0);
+    opacity: 0;
+  }
+}
+
+/* --------------------------------------------
+   Responsive
+   -------------------------------------------- */
+@media (max-width: 640px) {
+  .vt-loader-container {
+    padding: 2rem 1.5rem;
+    gap: 1.5rem;
+  }
+
+  .vt-loader-label {
+    font-size: 1.25rem;
+  }
+
+  .vt-loader-subtext {
+    font-size: 0.8rem;
+  }
+
+  .vt-progress-track {
+    max-width: 220px;
+  }
+}
+
+/* --------------------------------------------
+   Reduced Motion
+   -------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  .vt-pulse-ring,
+  .vt-pulse-core,
+  .vt-particle {
+    animation: none !important;
+  }
+
+  .vt-progress-fill {
+    transition: none;
+  }
+
+  .vt-progress-glow {
+    transition: none;
+  }
+}

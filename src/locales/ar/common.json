@@ -1,0 +1,117 @@
+{
+  "nav": {
+    "home": "الرئيسية",
+    "blogs": "المدونة", 
+    "contact": "اتصل بنا"
+  },
+  "social": {
+    "github": "جيت هاب",
+    "linkedin": "لينكد إن",
+    "facebook": "فيسبوك",
+    "twitter": "إكس"
+  },
+  "welcome": {
+    "slides": [
+      {
+        "tag": "تطوير شامل",
+        "label": "بناء · شحن · تطوير",
+        "sub": "React · Node.js · Python · ويب حديث",
+        "words": ["بناء.", "شحن.", "تطوير."]
+      },
+      {
+        "tag": "تصميم",
+        "label": "صياغة · كود · إبداع",
+        "sub": "واجهات مستخدم مثالية تحقق نتائج حقيقية",
+        "words": ["صياغة.", "كود.", "إبداع."]
+      },
+      {
+        "tag": "منتج",
+        "label": "التفكير · التصميم · التسليم",
+        "sub": "كود نظيف. تجربة مستخدم بديهية. تأثير دائم.",
+        "words": ["التفكير.", "التصميم.", "التسليم."]
+      }
+    ],
+    "getStarted": "ابدأ الآن",
+    "viewProjects": "عرض المشاريع",
+    "chips": ["React","Node.js","Python","UI/UX","TypeScript"]
+  },
+  "skills": {
+    "title": "المهارات والخبرات",
+    "subtitle": "نظرة شاملة على قدراتي الفنية والمهنية",
+    "categories": {
+      "languages": {
+        "title": "لغات البرمجة",
+        "skills": {
+          "python": "Python",
+          "javascript": "JavaScript",
+          "typescript": "TypeScript",
+          "cpp": "C++",
+          "htmlCss": "HTML و CSS",
+          "bash": "Bash/Shell"
+        }
+      },
+      "frameworks": {
+        "title": "الإطارات",
+        "skills": {
+          "react": "React.js",
+          "next": "Next.js",
+          "tailwind": "Tailwind CSS"
+        }
+      },
+      "tools": {
+        "title": "الأدوات والمنصات",
+        "skills": {
+          "github": "GitHub",
+          "vscode": "VS Code",
+          "figma": "Figma",
+          "aws": "AWS",
+          "gcp": "Google Cloud",
+          "kali": "Kali Linux"
+        }
+      },
+      "soft": {
+        "title": "المهارات الناعمة",
+        "skills": {
+          "problemSolving": "حل المشكلات",
+          "teamwork": "العمل الجماعي",
+          "uiDesign": "تصميم الواجهات",
+          "communication": "التواصل",
+          "creativity": "الإبداع",
+          "adaptability": "التكيف",
+          "timeManagement": "إدارة الوقت",
+          "remoteWork": "العمل عن بعد"
+        }
+      }
+    }
+  },
+  "journey": "رحلتي",
+  "footer": {
+    "kicker": "مبني لواجهات نظيفة لتحسين تجربة المستخدم",
+    "contact": "mohamedgamal2512009@gmail.com",
+    "newsletter": {
+      "title": "النشرات الإخبارية",
+      "subtitle": "احصل على الملاحظة التالية قبل نشرها على الموقع.",
+      "desc": "اترك اسمك والبريد الإلكتروني لتلقي تحديثات قصيرة عن تحسينات المحفظة وإصدارات المدونة.",
+      "name": "اسمك",
+      "email": "عنوان البريد الإلكتروني",
+      "submit": "اشترك الآن",
+      "sending": "جاري الإرسال...",
+      "success": "شكراً. تحقق من بريدك الإلكتروني للتحديث.",
+      "error": "حدث خطأ ما."
+    },
+    "rights": "{currentYear} VenomTech. جميع الحقوق محفوظة.",
+    "bottomLinks": {
+      "contact": "اتصل",
+      "blogs": "المدونة",
+      "privacy": "سياسة الخصوصية"
+    },
+    "focus": {
+      "title": "التركيز",
+      "items": ["تجارب المحفظة", "تصميم تجربة المستخدم", "تدفق نشر المدونة", "أنظمة واجهة مستجيبة"]
+    },
+    "navigate": {
+      "title": "التنقل"
+    }
+  }
+}
+

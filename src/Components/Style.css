@@ -1,0 +1,113 @@
+/* ============================================
+   VT SortMenu — Blue/Black/Red (Dark)
+                 Blue/Green/White (Light)
+   Blue opacity: 20% - 35%
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+
+/* ─── WRAPPER ─── */
+.vt-sort-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-family: 'JetBrains Mono', 'Courier New', monospace;
+}
+
+/* ─── LABEL ─── */
+.vt-sort-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--vt-skills-text-muted);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.vt-sort-label-accent {
+  color: var(--vt-skills-accent);
+  font-weight: 700;
+}
+
+/* ─── CONTROL ─── */
+.vt-sort-control {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+/* ─── SELECT ─── */
+.vt-sort-select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  padding: 10px 36px 10px 16px;
+  border-radius: 4px;
+  border: 2px solid var(--vt-skills-border);
+  background: var(--vt-skills-card-bg);
+  color: var(--vt-skills-text);
+  font-family: 'JetBrains Mono', 'Courier New', monospace;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  outline: none;
+  min-width: 180px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.vt-sort-select:hover {
+  border-color: var(--vt-skills-border-hover);
+}
+
+.vt-sort-select:focus {
+  border-color: var(--vt-skills-accent);
+  box-shadow: 0 0 0 3px var(--vt-blue-20);
+}
+
+/* ─── OPTIONS STYLING ─── */
+.vt-sort-select option {
+  background: var(--vt-skills-surface);
+  color: var(--vt-skills-text);
+  font-family: 'JetBrains Mono', 'Courier New', monospace;
+  font-size: 12px;
+  padding: 8px;
+}
+
+/* ─── CUSTOM ARROW ─── */
+.vt-sort-arrow {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: var(--vt-skills-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.vt-sort-control:hover .vt-sort-arrow {
+  color: var(--vt-skills-accent-hover);
+}
+
+.vt-sort-select:focus + .vt-sort-arrow {
+  transform: translateY(-50%) rotate(180deg);
+}
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 640px) {
+  .vt-sort-wrapper {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  
+  .vt-sort-select {
+    min-width: 160px;
+    width: 100%;
+  }
+}

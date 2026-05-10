@@ -1,0 +1,82 @@
+/* src/styles/globals.css - Global reset + theme variables */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* ThemeContext vars - light base */
+  --bg: #ffffff;
+  --text: #0f172a;
+  --muted: #4b5563;
+  --accent: #1e90ff;
+  --link: #1d4ed8;
+  --linkActive: #1535d3;
+  --cardBg: #ffffff;
+  --inputBg: #f8fafc;
+  --inputBorder: #e5e7eb;
+  --buttonBg: #2563eb;
+  --sidebarBg: #f5f7fb;
+  --sidebarBorder: #e5e7eb;
+  --hoverBg: rgba(0,0,0,0.08);
+  --menuBg: rgba(255,255,255,0.95);
+  --headerBg: rgba(255,255,255,0.6);
+  --ring: rgba(30,144,255,0.35);
+  --app-bg: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 50%, #f0f9ff 100%);
+
+  --primary-color: #667eea;
+  --text-primary: #1e293b;
+  --text-secondary: #64748b;
+  --bg-light: #f8fafc;
+  --bg-dark: #0f172a;
+  --border-color: #e2e8f0;
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+  --radius: 0.5rem;
+}
+
+[data-theme='dark'] {
+  /* ThemeContext dark vars */
+  --bg: #000000;
+  --text: #f1f5f9;
+  --muted: #a1a1aa;
+  --accent: #1e90ff;
+  --link: #9ec1ff;
+  --linkActive: #5b7cff;
+  --cardBg: #0f0f12;
+  --inputBg: #15151a;
+  --inputBorder: #2a2a32;
+  --buttonBg: #2563eb;
+  --sidebarBg: #0b0b0e;
+  --sidebarBorder: #1f1f25;
+  --hoverBg: rgba(255,255,255,0.08);
+  --menuBg: rgba(0,0,0,0.92);
+  --headerBg: rgba(0,0,0,0.4);
+  --ring: rgba(30,144,255,0.35);
+  --app-bg: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 50%, #16213e 100%);
+
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --bg-light: #0f172a;
+  --bg-dark: #f8fafc;
+  --border-color: #334155;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--app-bg);
+}
+
+.app-wrapper {
+  min-height: 100vh;
+}
+
+.page-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+

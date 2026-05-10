@@ -1,0 +1,117 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "blogs": "Blogs",
+    "contact": "Contacto"
+  },
+  "social": {
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "facebook": "Facebook",
+    "twitter": "X"
+  },
+  "welcome": {
+    "slides": [
+      {
+        "tag": "Full-Stack",
+        "label": "Construir · Enviar · Escalar",
+        "sub": "React · Node.js · Python · Web Moderno",
+        "words": ["Construir.", "Enviar.", "Escalar."]
+      },
+      {
+        "tag": "Diseño",
+        "label": "Crear · Codificar · Crear",
+        "sub": "Interfaces perfectas que generan resultados reales",
+        "words": ["Crear.", "Codificar.", "Crear."]
+      },
+      {
+        "tag": "Producto",
+        "label": "Pensar · Diseñar · Entregar",
+        "sub": "Código limpio. UX intuitiva. Impacto duradero.",
+        "words": ["Pensar.", "Diseñar.", "Entregar."]
+      }
+    ],
+    "getStarted": "Comenzar",
+    "viewProjects": "Ver Proyectos",
+    "chips": ["React","Node.js","Python","UI/UX","TypeScript"]
+  },
+  "skills": {
+    "title": "Habilidades y Experiencia",
+    "subtitle": "Una visión completa de mis capacidades técnicas y profesionales",
+    "categories": {
+      "languages": {
+        "title": "Lenguajes de Programación",
+        "skills": {
+          "python": "Python",
+          "javascript": "JavaScript",
+          "typescript": "TypeScript",
+          "cpp": "C++",
+          "htmlCss": "HTML y CSS",
+          "bash": "Bash/Shell"
+        }
+      },
+      "frameworks": {
+        "title": "Frameworks",
+        "skills": {
+          "react": "React.js",
+          "next": "Next.js",
+          "tailwind": "Tailwind CSS"
+        }
+      },
+      "tools": {
+        "title": "Herramientas y Plataformas",
+        "skills": {
+          "github": "GitHub",
+          "vscode": "VS Code",
+          "figma": "Figma",
+          "aws": "AWS",
+          "gcp": "Google Cloud",
+          "kali": "Kali Linux"
+        }
+      },
+      "soft": {
+        "title": "Habilidades Blandas",
+        "skills": {
+          "problemSolving": "Resolución de Problemas",
+          "teamwork": "Trabajo en Equipo",
+          "uiDesign": "Diseño UI",
+          "communication": "Comunicación",
+          "creativity": "Creatividad",
+          "adaptability": "Adaptabilidad",
+          "timeManagement": "Gestión del Tiempo",
+          "remoteWork": "Trabajo Remoto"
+        }
+      }
+    }
+  },
+  "journey": "Mi Trayectoria",
+  "footer": {
+    "kicker": "Construido para interfaces limpias, para mejorar la experiencia del usuario",
+    "contact": "mohamedgamal2512009@gmail.com",
+    "newsletter": {
+      "title": "Boletín",
+      "subtitle": "Recibe la siguiente nota de producto antes de que aterrice en el sitio.",
+      "desc": "Deja tu nombre y correo electrónico para recibir actualizaciones cortas sobre mejoras del portafolio, lanzamientos de blogs y trabajo del panel.",
+      "name": "Tu nombre",
+      "email": "Dirección de correo",
+      "submit": "Suscribirse ahora",
+      "sending": "Enviando...",
+      "success": "Gracias. Revisa tu correo para la actualización.",
+      "error": "Algo salió mal."
+    },
+    "rights": "{currentYear} VenomTech. Todos los derechos reservados.",
+    "bottomLinks": {
+      "contact": "Contacto",
+      "blogs": "Blogs",
+      "privacy": "Política de privacidad"
+    },
+    "focus": {
+      "title": "Enfoque",
+      "items": ["Experiencias de portafolio", "Diseño de experiencia de usuario", "Flujo de publicación de blogs", "Sistemas UI responsivos"]
+    },
+    "navigate": {
+      "title": "Navegar"
+    }
+  }
+}
+

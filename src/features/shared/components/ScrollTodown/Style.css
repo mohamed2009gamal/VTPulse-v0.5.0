@@ -1,0 +1,202 @@
+/* ============================================
+   Scroll Button — Full Modern Redesign
+   ============================================ */
+
+/* --------------------------------------------
+   Container
+   -------------------------------------------- */
+.scroll-button-container {
+  position: fixed;
+  bottom: 3rem;
+  left: 50%;
+  z-index: 50;
+
+  opacity: 1;
+  transform: translateX(-50%) translateY(0) scale(1);
+  transition: opacity 0.35s cubic-bezier(0.4, 0, 0.2, 1),
+              transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  pointer-events: auto;
+}
+
+.scroll-button-container.hidden {
+  opacity: 0;
+  transform: translateX(-50%) translateY(12px) scale(0.92);
+  pointer-events: none;
+}
+
+/* --------------------------------------------
+   Button Base
+   -------------------------------------------- */
+.scroll-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+
+  min-width: 3.5rem;
+  min-height: 6rem;
+  padding: 1rem 1.25rem;
+  border: none;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.12),
+              0 1px 2px rgba(0, 0, 0, 0.08),
+              inset 0 1px 0 rgba(255, 255, 255, 0.15);
+
+  cursor: pointer;
+  color: inherit;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+
+  transition: transform 0.2s ease, box-shadow 0.2s ease,
+              background 0.2s ease;
+}
+
+.scroll-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.16),
+              0 2px 4px rgba(0, 0, 0, 0.1),
+              inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.scroll-button:active {
+  transform: translateY(0) scale(0.96);
+  transition-duration: 0.1s;
+}
+
+.scroll-button:focus-visible {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+.scroll-button:disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+
+/* --------------------------------------------
+   Typography & Label
+   -------------------------------------------- */
+.scroll-label {
+  display: block;
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  line-height: 1;
+  opacity: 0.7;
+  user-select: none;
+}
+
+/* --------------------------------------------
+   Decorative Lines
+   -------------------------------------------- */
+.scroll-divider,
+.scroll-accent-line {
+  display: block;
+  width: 1px;
+  height: 1.25rem;
+  border-radius: 1px;
+  transition: height 0.3s ease, opacity 0.3s ease;
+}
+
+.scroll-divider {
+  background: linear-gradient(to bottom, transparent, #ef4444);
+  opacity: 0.8;
+}
+
+.scroll-accent-line {
+  background: linear-gradient(to bottom, #3b82f6, transparent);
+  opacity: 0.6;
+}
+
+.scroll-button:hover .scroll-divider {
+  height: 1.5rem;
+  opacity: 1;
+}
+
+.scroll-button:hover .scroll-accent-line {
+  height: 1.5rem;
+  opacity: 0.9;
+}
+
+/* --------------------------------------------
+   Icon / SVG
+   -------------------------------------------- */
+.scroll-button svg {
+  display: block;
+  flex-shrink: 0;
+  animation: gentle-bob 2s ease-in-out infinite;
+  transition: transform 0.3s ease;
+}
+
+.scroll-button:hover svg {
+  animation-duration: 1s;
+}
+
+@keyframes gentle-bob {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(4px);
+  }
+}
+
+/* --------------------------------------------
+   Dark Theme Overrides
+   -------------------------------------------- */
+[data-theme="dark"] .scroll-button,
+.scroll-button-container[data-theme="dark"] .scroll-button {
+  background: rgba(0, 0, 0, 0.25);
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.3),
+              0 1px 2px rgba(0, 0, 0, 0.2),
+              inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+[data-theme="dark"] .scroll-button:hover {
+  background: rgba(0, 0, 0, 0.35);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4),
+              0 2px 4px rgba(0, 0, 0, 0.25),
+              inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+/* --------------------------------------------
+   Small Devices — Button Disabled / Hidden
+   -------------------------------------------- */
+@media (max-width: 768px) {
+  .scroll-button-container {
+    display: none !important;
+  }
+}
+
+/* --------------------------------------------
+   Reduced Motion
+   -------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  .scroll-button-container,
+  .scroll-button,
+  .scroll-divider,
+  .scroll-accent-line {
+    transition: none !important;
+    animation: none !important;
+  }
+
+  .scroll-button svg {
+    animation: none !important;
+  }
+}
+
+/* --------------------------------------------
+   Print Styles
+   -------------------------------------------- */
+@media print {
+  .scroll-button-container {
+    display: none !important;
+  }
+}

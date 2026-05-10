@@ -1,0 +1,679 @@
+/* ============================================
+   BuyMeCoffee Section — Blue/Black/Red (Dark)
+                         Blue/Green/White (Light)
+   Blue opacity: 20% - 35%
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+
+/* ─── BASE ─── */
+.bmc-section {
+  width: 100%;
+  padding: 80px 20px;
+  position: relative;
+  overflow: hidden;
+  background-color: var(--vt-skills-bg);
+  color: var(--vt-skills-text);
+  font-family: 'JetBrains Mono', 'Courier New', monospace;
+}
+
+.bmc-container {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+/* ─── SECTION HEADER ─── */
+.bmc-section-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.bmc-section-accent {
+  color: var(--vt-skills-accent);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.bmc-section-title {
+  font-family: 'JetBrains Mono', 'Courier New', monospace;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin: 0;
+  color: var(--vt-skills-text);
+}
+
+/* ─── HERO ─── */
+.bmc-hero {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.bmc-hero-label {
+  font-size: 12px;
+  letter-spacing: 0.15em;
+  font-weight: 600;
+  color: var(--vt-skills-text-muted);
+}
+
+.bmc-accent {
+  color: var(--vt-skills-accent);
+}
+
+.bmc-hero-title {
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: clamp(32px, 6vw, 56px);
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  margin: 0;
+  color: var(--vt-skills-text);
+}
+
+.bmc-bracket {
+  color: var(--vt-skills-accent);
+  font-family: 'JetBrains Mono', 'Courier New', monospace;
+  font-weight: 400;
+}
+
+.bmc-highlight {
+  font-style: italic;
+  color: var(--vt-skills-accent-hover);
+}
+
+.bmc-hero-subtitle {
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  max-width: 560px;
+  margin: 0;
+  color: var(--vt-skills-text-muted);
+}
+
+/* ─── COUNTER ─── */
+.bmc-counter-strip {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  padding: 20px 32px;
+  border-radius: 4px;
+  border: 2px solid var(--vt-skills-border);
+  margin-top: 16px;
+  background-color: var(--vt-skills-surface);
+}
+
+.bmc-counter-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 0 28px;
+}
+
+.bmc-counter-num {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--vt-skills-accent);
+}
+
+.bmc-num-green {
+  color: var(--vt-green);
+}
+
+.bmc-counter-label {
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  font-weight: 600;
+  color: var(--vt-skills-text-muted);
+}
+
+.bmc-counter-divider {
+  width: 1px;
+  height: 40px;
+  background-color: var(--vt-skills-border);
+}
+
+/* ─── WHY CARDS ─── */
+.bmc-why-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.bmc-why-card {
+  padding: 24px;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  position: relative;
+  overflow: hidden;
+  background-color: var(--vt-skills-card-bg);
+  border: 2px solid var(--vt-skills-border);
+  backdrop-filter: blur(8px);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.bmc-why-card:hover {
+  border-color: var(--vt-skills-border-hover);
+  box-shadow: var(--vt-skills-shadow);
+}
+
+.bmc-why-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+  background: var(--vt-skills-progress);
+  color: var(--vt-white);
+}
+
+.bmc-why-title {
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  margin: 0;
+  line-height: 1.3;
+  color: var(--vt-skills-text);
+}
+
+.bmc-why-desc {
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0;
+  color: var(--vt-skills-text-muted);
+}
+
+.bmc-why-line {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--vt-skills-progress);
+}
+
+/* ─── TIERS ─── */
+.bmc-selected-display {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 24px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  position: relative;
+  overflow: hidden;
+  background-color: var(--vt-skills-card-bg);
+  border: 2px solid var(--vt-skills-accent);
+  box-shadow: 0 4px 16px var(--vt-blue-20);
+}
+
+.bmc-selected-emoji {
+  font-size: 32px;
+  line-height: 1;
+}
+
+.bmc-selected-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.bmc-selected-name {
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: var(--vt-skills-text);
+}
+
+.bmc-selected-desc {
+  font-size: 11px;
+  letter-spacing: 0.05em;
+  color: var(--vt-skills-text-muted);
+}
+
+.bmc-selected-amount {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--vt-skills-accent);
+}
+
+.bmc-selected-accent {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 6px;
+  height: 100%;
+  background: var(--vt-skills-progress);
+}
+
+.bmc-tiers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 12px;
+}
+
+.bmc-tier-card {
+  position: relative;
+  padding: 16px 12px;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  background-color: var(--vt-skills-card-bg);
+  border: 2px solid var(--vt-skills-border);
+  color: var(--vt-skills-text);
+  font-family: 'JetBrains Mono', 'Courier New', monospace;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.bmc-tier-card:hover {
+  border-color: var(--vt-skills-border-hover);
+  box-shadow: var(--vt-skills-shadow);
+}
+
+.bmc-tier-selected {
+  border-color: var(--vt-skills-accent);
+  box-shadow: 0 4px 16px var(--vt-blue-20);
+}
+
+.bmc-tier-emoji {
+  font-size: 24px;
+  line-height: 1;
+}
+
+.bmc-tier-name {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--vt-skills-text);
+}
+
+.bmc-tier-amount {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--vt-skills-accent);
+}
+
+.bmc-tier-desc {
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 9px;
+  letter-spacing: 0.03em;
+  color: var(--vt-skills-text-muted);
+  text-align: center;
+}
+
+.bmc-tier-check {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--vt-skills-accent);
+  color: var(--vt-white);
+}
+
+/* ─── PAYMENT ─── */
+.bmc-payment-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.bmc-payment-card {
+  width: 100%;
+  padding: 16px 20px;
+  border-radius: 4px;
+  text-align: left;
+  background-color: var(--vt-skills-card-bg);
+  border: 2px solid var(--vt-skills-border);
+  color: var(--vt-skills-text);
+  font-family: 'JetBrains Mono', 'Courier New', monospace;
+  cursor: pointer;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.bmc-payment-card:hover {
+  border-color: var(--vt-skills-border-hover);
+  box-shadow: var(--vt-skills-shadow);
+}
+
+.bmc-payment-active {
+  border-color: var(--vt-skills-accent);
+  box-shadow: 0 4px 16px var(--vt-blue-20);
+}
+
+.bmc-payment-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.bmc-payment-icon-wrapper {
+  width: 40px;
+  height: 40px;
+  border-radius: 4px;
+  border: 2px solid var(--vt-skills-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--vt-skills-accent);
+}
+
+.bmc-payment-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.bmc-payment-name {
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--vt-skills-text);
+}
+
+.bmc-payment-desc {
+  font-size: 10px;
+  letter-spacing: 0.05em;
+  color: var(--vt-skills-text-muted);
+}
+
+.bmc-payment-badge {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 4px 10px;
+  border-radius: 2px;
+  flex-shrink: 0;
+  background: var(--vt-skills-accent);
+  color: var(--vt-white);
+}
+
+/* IBAN Expand */
+.bmc-payment-expand {
+  overflow: hidden;
+  margin-top: 16px;
+}
+
+.bmc-iban-details {
+  padding: 16px;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background-color: var(--vt-skills-surface);
+  border: 1px solid var(--vt-skills-border);
+}
+
+.bmc-iban-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.bmc-iban-label {
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  font-weight: 600;
+  color: var(--vt-skills-text-muted);
+  flex-shrink: 0;
+}
+
+.bmc-iban-value {
+  font-size: 12px;
+  font-weight: 700;
+  padding: 8px 14px;
+  border-radius: 4px;
+  border: 1px solid var(--vt-skills-border);
+  cursor: pointer;
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--vt-skills-accent);
+  background-color: var(--vt-skills-bg);
+  transition: border-color 0.2s ease;
+  font-family: 'JetBrains Mono', 'Courier New', monospace;
+}
+
+.bmc-iban-value:hover {
+  border-color: var(--vt-skills-accent);
+}
+
+.bmc-copied-badge {
+  font-size: 9px;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 2px;
+  letter-spacing: 0.05em;
+  background: var(--vt-green);
+  color: var(--vt-white);
+}
+
+/* Pay Button */
+.bmc-pay-button {
+  width: 100%;
+  padding: 16px 24px;
+  border-radius: 4px;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: var(--vt-skills-progress);
+  color: var(--vt-white);
+  border: 2px solid transparent;
+  transition: filter 0.2s ease, box-shadow 0.3s ease;
+}
+
+.bmc-pay-button:hover {
+  filter: brightness(1.1);
+  box-shadow: 0 8px 24px var(--vt-blue-30);
+}
+
+.bmc-pay-icon {
+  font-size: 20px;
+}
+
+.bmc-pay-amount {
+  font-weight: 700;
+  padding: 4px 12px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 2px;
+  margin-left: 4px;
+  font-family: 'JetBrains Mono', 'Courier New', monospace;
+}
+
+.bmc-pay-note {
+  text-align: center;
+  font-size: 10px;
+  letter-spacing: 0.05em;
+  margin-top: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: var(--vt-skills-text-muted);
+}
+
+/* ─── FAQ ─── */
+.bmc-faq-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.bmc-faq-item {
+  border-radius: 4px;
+  overflow: hidden;
+  background-color: var(--vt-skills-card-bg);
+  border: 2px solid var(--vt-skills-border);
+  transition: border-color 0.3s ease;
+}
+
+.bmc-faq-item:hover {
+  border-color: var(--vt-skills-border-hover);
+}
+
+.bmc-faq-open {
+  border-color: var(--vt-skills-accent);
+}
+
+.bmc-faq-question {
+  width: 100%;
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-align: left;
+  color: var(--vt-skills-text);
+}
+
+.bmc-faq-question svg {
+  color: var(--vt-skills-accent);
+  flex-shrink: 0;
+}
+
+.bmc-faq-answer {
+  padding: 0 20px 18px;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 14px;
+  line-height: 1.7;
+  border-top: 1px solid var(--vt-skills-border);
+  padding-top: 14px;
+  color: var(--vt-skills-text-muted);
+}
+
+/* ─── SUCCESS TOAST ─── */
+.bmc-success-toast {
+  position: fixed;
+  bottom: 32px;
+  left: 50%;
+  padding: 20px 28px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  z-index: 1000;
+  min-width: 320px;
+  background-color: var(--vt-skills-card-bg);
+  border: 2px solid var(--vt-skills-accent);
+  box-shadow: var(--vt-skills-shadow);
+  color: var(--vt-skills-text);
+}
+
+.bmc-success-accent {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: var(--vt-skills-progress);
+}
+
+.bmc-success-icon {
+  font-size: 28px;
+  flex-shrink: 0;
+}
+
+.bmc-success-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.bmc-success-title {
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: var(--vt-skills-text);
+}
+
+.bmc-success-text {
+  font-size: 12px;
+  letter-spacing: 0.03em;
+  color: var(--vt-skills-text-muted);
+}
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 640px) {
+  .bmc-section {
+    padding: 48px 16px;
+  }
+  
+  .bmc-container {
+    gap: 48px;
+  }
+  
+  .bmc-why-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .bmc-tiers-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .bmc-counter-box {
+    padding: 0 16px;
+  }
+  
+  .bmc-counter-num {
+    font-size: 22px;
+  }
+  
+  .bmc-payment-badge {
+    display: none;
+  }
+  
+  .bmc-success-toast {
+    min-width: auto;
+    width: calc(100% - 32px);
+    max-width: 400px;
+  }
+}
