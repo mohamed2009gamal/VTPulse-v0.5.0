@@ -48,39 +48,52 @@ const ContactForm = () => {
       const {
         REACT_APP_EMAILJS_SERVICE_ID,
         REACT_APP_EMAILJS_TEMPLATE_ID,
-        REACT_APP_EMAILJS_PUBLIC_KEY
+        REACT_APP_EMAILJS_PUBLIC_KEY,
+        REACT_APP_USE_EMAILJS
       } = process.env;
 
-      if (!REACT_APP_EMAILJS_SERVICE_ID || !REACT_APP_EMAILJS_TEMPLATE_ID || !REACT_APP_EMAILJS_PUBLIC_KEY) {
-        throw new Error(
-          'EmailJS is not configured. Set REACT_APP_EMAILJS_SERVICE_ID, REACT_APP_EMAILJS_TEMPLATE_ID, and REACT_APP_EMAILJS_PUBLIC_KEY.'
+      const useEmailJS = String(REACT_APP_USE_EMAILJS).toLowerCase() === 'true';
+
+      if (useEmailJS) {
+        if (!REACT_APP_EMAILJS_SERVICE_ID || !REACT_APP_EMAILJS_TEMPLATE_ID || !REACT_APP_EMAILJS_PUBLIC_KEY) {
+          throw new Error(
+            'EmailJS is enabled but not configured. Set REACT_APP_EMAILJS_SERVICE_ID, REACT_APP_EMAILJS_TEMPLATE_ID, and REACT_APP_EMAILJS_PUBLIC_KEY.'
+          );
+        }
+
+        const emailjs = await import('@emailjs/browser');
+
+        const templateParams = {
+          firstName: formData.firstName || '',
+          lastName: formData.lastName || '',
+          company: formData.company || '',
+          phone: formData.phone || '',
+          email: formData.email,
+          message: formData.message,
+          privacy: formData.privacy ? 'Yes' : 'No'
+        };
+
+        await emailjs.send(
+          REACT_APP_EMAILJS_SERVICE_ID,
+          REACT_APP_EMAILJS_TEMPLATE_ID,
+          templateParams,
+          REACT_APP_EMAILJS_PUBLIC_KEY
         );
+
+        // Notify backend to save message but skip backend email sending (EmailJS already sent it)
+        await fetch(`/api/messages`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ ...formData, sendEmail: false }),
+        });
+      } else {
+        // EmailJS disabled: post to backend and allow backend to send email (if configured there)
+        await fetch(`/api/messages`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ ...formData, sendEmail: true }),
+        });
       }
-
-      const emailjs = await import('@emailjs/browser');
-
-      const templateParams = {
-        firstName: formData.firstName || '',
-        lastName: formData.lastName || '',
-        company: formData.company || '',
-        phone: formData.phone || '',
-        email: formData.email,
-        message: formData.message,
-        privacy: formData.privacy ? 'Yes' : 'No'
-      };
-
-      await emailjs.send(
-        REACT_APP_EMAILJS_SERVICE_ID,
-        REACT_APP_EMAILJS_TEMPLATE_ID,
-        templateParams,
-        REACT_APP_EMAILJS_PUBLIC_KEY
-      );
-
-      await fetch(`/api/messages`, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...formData, sendEmail: false }),
-      });
 
       setSubmitted(true);
       setFormData({ firstName: "", lastName: "", company: "", email: "", phone: "", message: "", privacy: false });

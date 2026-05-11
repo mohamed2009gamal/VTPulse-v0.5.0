@@ -42,7 +42,7 @@ function SocialButtons({ providers, onGoogleLogin, onGithubLogin }) {
         type="button"
         className={`social-btn ${!providers.google ? 'disabled' : ''}`}
         onClick={onGoogleLogin}
-        disabled={!providers.google}
+        aria-disabled={!providers.google}
         aria-label={providers.google ? 'Sign in with Google' : 'Google sign-in unavailable'}
       >
         <FaGoogle aria-hidden="true" />
@@ -53,7 +53,7 @@ function SocialButtons({ providers, onGoogleLogin, onGithubLogin }) {
         type="button"
         className={`social-btn ${!providers.github ? 'disabled' : ''}`}
         onClick={onGithubLogin}
-        disabled={!providers.github}
+        aria-disabled={!providers.github}
         aria-label={providers.github ? 'Sign in with GitHub' : 'GitHub sign-in unavailable'}
       >
         <FaGithub aria-hidden="true" />

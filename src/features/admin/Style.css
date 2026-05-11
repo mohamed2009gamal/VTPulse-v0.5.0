@@ -388,6 +388,13 @@
   cursor: not-allowed;
 }
 
+/* If provider isn't configured we still allow clicks to show a helpful message.
+   Use the `.disabled` class for visual hint while keeping the pointer cursor. */
+.social-btn.disabled {
+  opacity: 0.6;
+  cursor: pointer !important;
+}
+
 /* Divider */
 .divider {
   display: flex;
